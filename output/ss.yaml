@@ -5,76 +5,58 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-89.125.151.127-chacha20
+- name: SS-20.164.210.249-chacha20
   type: ss
-  server: 89.125.151.127
-  port: 44310
+  server: 20.164.210.249
+  port: 4435
   cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
+  password: WDpvByKIKrB30kNl
   udp: true
-- name: SS-141.98.101.181-aes-128-
+- name: SS-102.37.156.224-chacha20
   type: ss
-  server: 141.98.101.181
-  port: 44349
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: SS-51.222.141.125-aes-256-
-  type: ss
-  server: 51.222.141.125
-  port: 44552
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: SS-51.222.12.127-aes-256-
-  type: ss
-  server: 51.222.12.127
-  port: 44559
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: SS-84.247.155.196-aes-256-
-  type: ss
-  server: 84.247.155.196
-  port: 8064
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: SS-141.98.101.178-aes-128-
-  type: ss
-  server: 141.98.101.178
-  port: 44380
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: SS-198.98.53.130-chacha20
-  type: ss
-  server: 198.98.53.130
-  port: 44395
+  server: 102.37.156.224
+  port: 44352
   cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: SS-82.38.31.162-chacha20
+  type: ss
+  server: 82.38.31.162
+  port: 44360
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: SS-a.xstupid.com-aes-128-
+  type: ss
+  server: a.xstupid.com
+  port: 44361
+  cipher: aes-128-gcm
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  udp: true
+- name: SS-108.181.121.170-chacha20
+  type: ss
+  server: 108.181.121.170
+  port: 44371
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-89.125.151.127-chacha20
-  - SS-141.98.101.181-aes-128-
-  - SS-51.222.141.125-aes-256-
-  - SS-51.222.12.127-aes-256-
-  - SS-84.247.155.196-aes-256-
-  - SS-141.98.101.178-aes-128-
-  - SS-198.98.53.130-chacha20
+  - SS-20.164.210.249-chacha20
+  - SS-102.37.156.224-chacha20
+  - SS-82.38.31.162-chacha20
+  - SS-a.xstupid.com-aes-128-
+  - SS-108.181.121.170-chacha20
 - name: Auto
   type: url-test
   proxies:
-  - SS-89.125.151.127-chacha20
-  - SS-141.98.101.181-aes-128-
-  - SS-51.222.141.125-aes-256-
-  - SS-51.222.12.127-aes-256-
-  - SS-84.247.155.196-aes-256-
-  - SS-141.98.101.178-aes-128-
-  - SS-198.98.53.130-chacha20
+  - SS-20.164.210.249-chacha20
+  - SS-102.37.156.224-chacha20
+  - SS-82.38.31.162-chacha20
+  - SS-a.xstupid.com-aes-128-
+  - SS-108.181.121.170-chacha20
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

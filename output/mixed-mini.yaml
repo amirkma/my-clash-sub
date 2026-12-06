@@ -5,278 +5,279 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: VLESS-89.106.206.29
+- name: TROJAN-136.176.67.243
+  type: trojan
+  server: 136.176.67.243
+  port: 8443
+  password: 96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
+  udp: true
+  tls: true
+  sni: fr.pipewer.com#GetXConfig-1
+  skip-cert-verify: true
+- name: VLESS-162.248.166.71
   type: vless
-  server: 89.106.206.29
-  port: 43973
-  uuid: 096959ae-1104-40a6-b089-601c6606ad00
+  server: 162.248.166.71
+  port: 443
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  udp: true
+  tls: true
+  network: xhttp
+  sni: 51.baklajann.ru
+- name: VLESS-vde.b.qaz.it.com
+  type: vless
+  server: vde.b.qaz.it.com
+  port: 9543
+  uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+    fingerprint: firefox
+  sni: storage.yandexcloud.net
+- name: VLESS-fr-free.vallystream.com
+  type: vless
+  server: fr-free.vallystream.com
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  udp: true
+  tls: true
+  network: xhttp
+  sni: fr-free.vallystream.com#GetXConfig-6
+- name: VLESS-serv2simbaserver.itsthepx.shop
+  type: vless
+  server: serv2simbaserver.itsthepx.shop
+  port: 8446
+  uuid: ba92afaf-c97a-434c-b9bc-68d04954f68d
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 4zpPgJJFenKuSLN8QAhoa2ZorDk67dLaJrgmuNnEZRo
+    fingerprint: chrome
+  sni: play.google.com
+- name: VLESS-13.49.101.164
+  type: vless
+  server: 13.49.101.164
+  port: 443
+  uuid: 37b7a0af-50b6-492b-ae70-daeb4e8ed3c2
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R5kv3wMcB3-DbGqUlvRHhoBnUAW0jIqL8Yuf4hA0KG0
+    fingerprint: chrome
+  sni: www.microsoft.com
+- name: 'نامشخص 🏳️ | @GetXConfig | #15804-14'
+  type: vmess
+  server: mahditst3.goalir.co.uk
+  port: 2053
+  uuid: ed7d673d-630e-4253-a30f-7696639412ae
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
-  network: tcp#GetXConfig-1
-- name: VLESS-185.181.61.35
-  type: vless
-  server: 185.181.61.35
-  port: 8443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
   network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
-  sni: no1.nfnpx.online
-- name: VLESS-img.tworiverssoftware.com
+- name: VLESS-172.67.149.23
   type: vless
-  server: img.tworiverssoftware.com
-  port: 8443
-  uuid: TELEGRAM-ID-conf0088
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oUJl9fhLvCqVeu7gZ1nGCIttWzrhddMpyVgo02do8lo
-    fingerprint: chrome
-  sni: dubbelh.nl
-- name: VLESS-chatgpt.com
-  type: vless
-  server: chatgpt.com
-  port: 2083
-  uuid: b548f8b8-3341-47fd-9031-249ab79806b2
+  server: 172.67.149.23
+  port: 2096
+  uuid: 50414e45-4c5f-5a45-5553-843ff44251c2
   udp: true
   tls: true
   network: ws
-  ws-path: /ed=4096
+  ws-path: /stream/PANEL_ZEUS/843ff44251c2
   ws-headers:
-    Host: arzooni.vezzeee.com
-  sni: arzooni.vezzeee.com
-- name: VLESS-p1real1.greewebservices.ir
-  type: vless
-  server: p1real1.greewebservices.ir
-  port: 1230
-  uuid: 7a8fb6af-fd2b-409e-ab1d-729d3bc80e8c
+    Host: k1zztyenuvbs.awzh8gevukos.workers.dev
+  sni: k1zztyenuvbs.awzh8gevukos.workers.dev#GetXConfig-16
+- name: SS-89.125.151.127-chacha20
+  type: ss
+  server: 89.125.151.127
+  port: 44318
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-    fingerprint: chrome
-  sni: play.googleapis.com#GetXConfig-11
-- name: VLESS-sanaei.velqarion.ir
-  type: vless
-  server: sanaei.velqarion.ir
-  port: 443
-  uuid: 1d07b529-16b4-4570-9e16-2512a59ebd24
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GCpKBvb9VcG7FDAexwYdBg_AJQfk8N53PJfifziZGwY
-    short-id: 59ca07ec
-    fingerprint: chrome
-  sni: dl.google.com
-- name: VLESS-46.243.234.101
-  type: vless
-  server: 46.243.234.101
-  port: 445
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  udp: true
-  tls: true
-  network: grpc
-  grpc-service-name: grpc
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-    fingerprint: firefox
-  sni: passport.yandex.ru#GetXConfig-16
-- name: VLESS-152.234.226.27
-  type: vless
-  server: 152.234.226.27
-  port: 12659
-  uuid: 5ef1660b-695e-439c-afe1-16bdbc868da3
-  udp: true
-  tls: true
-  network: grpc
-  grpc-service-name: grpc_common11
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: L59_0w42wQeOIsPyHw2Tp_VY7tMMD46PY3RttzkfEFQ
-    fingerprint: firefox
-  sni: android.clients.google.com
-- name: VLESS-game.celvixo.ir
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: a6ffcd47-58bf-4099-2a89-4cc0c164ae9e
+- name: 'نامشخص 🏳️ | @GetXConfig | #15807-19'
+  type: vmess
+  server: spain.smartpump.ir
+  port: 2045
+  uuid: 8786ddc4-af32-4484-881d-42201e73613b
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
-  network: ws#GetXConfig-20
-- name: SS-leviko-gb6088.shopingggg.ir-aes-128-
-  type: ss
-  server: leviko-gb6088.shopingggg.ir
-  port: 44322
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: VLESS-p11real3.greewebservices.ir
+  network: tcp
+- name: VLESS-196.240.125.20
   type: vless
-  server: p11real3.greewebservices.ir
-  port: 1040
-  uuid: 7a8fb6af-fd2b-409e-ab1d-729d3bc80e8c
+  server: 196.240.125.20
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
   udp: true
   tls: true
   network: tcp
+  sni: api-v1-6b10251e.vmagnum.win#GetXConfig-21
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    fingerprint: chrome
-  sni: play.googleapis.com
-- name: VLESS-xup.vezzeee.com
+- name: VLESS-177.3.209.36
   type: vless
-  server: xup.vezzeee.com
+  server: 177.3.209.36
   port: 443
-  uuid: 75028b94-1503-47ba-abf0-ecbeaf3db28b
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws-direct-se3
+  ws-headers:
+    Host: se3.mmgse.dynv6.net
+  sni: se3.mmgse.dynv6.net#GetXConfig-23
+- name: VLESS-piracy-android.video-streams.org
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: b9f1fce4-3d74-4933-ab81-f8073224a016
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: piracy-android.video-streams.org
+  sni: piracy-android.video-streams.org#GetXConfig-25
+- name: VLESS-static.plumstatic.com
+  type: vless
+  server: static.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  sni: static.plumstatic.com#GetXConfig-27
+- name: VLESS-5.255.100.156
+  type: vless
+  server: 5.255.100.156
+  port: 2053
+  uuid: caae1933-40df-4835-914b-28548e98e320
   udp: true
   tls: true
   network: xhttp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 94-YJZetAQK8NJC3YuOe_N4j-oAN4x4hTlC-el9Rul4
-    fingerprint: chrome
-  sni: www.nvidia.com
-- name: VLESS-p1real5.greewebservices.ir
+    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
+    fingerprint: firefox
+  sni: cdn-ams1.xecox.com
+- name: 'نامشخص 🏳️ | @GetXConfig | #15813-31'
+  type: vmess
+  server: vlesse.fsonwon.tech
+  port: 8080
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /vmess
+  ws-headers:
+    Host: vlesse.fsonwon.tech
+- name: VLESS-ProxyIP.SE.CMLiussss.net
   type: vless
-  server: p1real5.greewebservices.ir
-  port: 1270
-  uuid: 7a8fb6af-fd2b-409e-ab1d-729d3bc80e8c
+  server: ProxyIP.SE.CMLiussss.net
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    fingerprint: chrome
-  sni: play.googleapis.com
-- name: 'نامشخص 🏳️ | @GetXConfig | #15776-29'
-  type: vmess
-  server: treasures-courage-concentrate-indianapolis.trycloudflare.com
+  network: ws
+  ws-path: /pyip=ProxyIP.SE.CMLiussss.net
+  ws-headers:
+    Host: aiyawoqushangtoule.dpdns.org
+  sni: aiyawoqushangtoule.dpdns.org
+- name: VLESS-ProxyIP.LV.CMLiussss.net
+  type: vless
+  server: ProxyIP.LV.CMLiussss.net
   port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /pyip=ProxyIP.LV.CMLiussss.net
+  ws-headers:
+    Host: aiyawoqushangtoule.dpdns.org
+  sni: aiyawoqushangtoule.dpdns.org
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-37
+  type: vmess
+  server: US032024.ssgreen.org
+  port: 443
+  uuid: 9465821e-3544-4a52-bade-887e5ea5d063
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   network: ws
-  ws-path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+  ws-path: /wes
   ws-headers:
-    Host: treasures-courage-concentrate-indianapolis.trycloudflare.com
-- name: TROJAN-eukhost.com
-  type: trojan
-  server: eukhost.com
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: true
-- name: TROJAN-zhilegelian444.bpca2026.top
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- name: TROJAN-t2w2t2w2.bpca2026.top
-  type: trojan
-  server: t2w2t2w2.bpca2026.top
-  port: 443
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  udp: true
-  tls: true
-  sni: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
-- name: 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-34
+    Host: US032024.ssgreen.org
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
   type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: US122206.ssgreen.org
+  port: 443
+  uuid: eac8a821-f188-4441-bc1c-f01f6be860b0
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-35
-  type: vmess
-  server: 66.163.125.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-36
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
+  network: ws
+  ws-path: /wes
+  ws-headers:
+    Host: US122206.ssgreen.org
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VLESS-89.106.206.29
-  - VLESS-185.181.61.35
-  - VLESS-img.tworiverssoftware.com
-  - VLESS-chatgpt.com
-  - VLESS-p1real1.greewebservices.ir
-  - VLESS-sanaei.velqarion.ir
-  - VLESS-46.243.234.101
-  - VLESS-152.234.226.27
-  - VLESS-game.celvixo.ir
-  - SS-leviko-gb6088.shopingggg.ir-aes-128-
-  - VLESS-p11real3.greewebservices.ir
-  - VLESS-xup.vezzeee.com
-  - VLESS-p1real5.greewebservices.ir
-  - 'نامشخص 🏳️ | @GetXConfig | #15776-29'
-  - TROJAN-eukhost.com
-  - TROJAN-zhilegelian444.bpca2026.top
-  - TROJAN-t2w2t2w2.bpca2026.top
-  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-34
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-35
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-36
+  - TROJAN-136.176.67.243
+  - VLESS-162.248.166.71
+  - VLESS-vde.b.qaz.it.com
+  - VLESS-fr-free.vallystream.com
+  - VLESS-serv2simbaserver.itsthepx.shop
+  - VLESS-13.49.101.164
+  - 'نامشخص 🏳️ | @GetXConfig | #15804-14'
+  - VLESS-172.67.149.23
+  - SS-89.125.151.127-chacha20
+  - 'نامشخص 🏳️ | @GetXConfig | #15807-19'
+  - VLESS-196.240.125.20
+  - VLESS-177.3.209.36
+  - VLESS-piracy-android.video-streams.org
+  - VLESS-static.plumstatic.com
+  - VLESS-5.255.100.156
+  - 'نامشخص 🏳️ | @GetXConfig | #15813-31'
+  - VLESS-ProxyIP.SE.CMLiussss.net
+  - VLESS-ProxyIP.LV.CMLiussss.net
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-37
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
 - name: Auto
   type: url-test
   proxies:
-  - VLESS-89.106.206.29
-  - VLESS-185.181.61.35
-  - VLESS-img.tworiverssoftware.com
-  - VLESS-chatgpt.com
-  - VLESS-p1real1.greewebservices.ir
-  - VLESS-sanaei.velqarion.ir
-  - VLESS-46.243.234.101
-  - VLESS-152.234.226.27
-  - VLESS-game.celvixo.ir
-  - SS-leviko-gb6088.shopingggg.ir-aes-128-
-  - VLESS-p11real3.greewebservices.ir
-  - VLESS-xup.vezzeee.com
-  - VLESS-p1real5.greewebservices.ir
-  - 'نامشخص 🏳️ | @GetXConfig | #15776-29'
-  - TROJAN-eukhost.com
-  - TROJAN-zhilegelian444.bpca2026.top
-  - TROJAN-t2w2t2w2.bpca2026.top
-  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-34
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-35
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-36
+  - TROJAN-136.176.67.243
+  - VLESS-162.248.166.71
+  - VLESS-vde.b.qaz.it.com
+  - VLESS-fr-free.vallystream.com
+  - VLESS-serv2simbaserver.itsthepx.shop
+  - VLESS-13.49.101.164
+  - 'نامشخص 🏳️ | @GetXConfig | #15804-14'
+  - VLESS-172.67.149.23
+  - SS-89.125.151.127-chacha20
+  - 'نامشخص 🏳️ | @GetXConfig | #15807-19'
+  - VLESS-196.240.125.20
+  - VLESS-177.3.209.36
+  - VLESS-piracy-android.video-streams.org
+  - VLESS-static.plumstatic.com
+  - VLESS-5.255.100.156
+  - 'نامشخص 🏳️ | @GetXConfig | #15813-31'
+  - VLESS-ProxyIP.SE.CMLiussss.net
+  - VLESS-ProxyIP.LV.CMLiussss.net
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-37
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

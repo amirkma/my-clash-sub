@@ -5,6 +5,23 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: TROJAN-62.60.209.6
+  type: trojan
+  server: 62.60.209.6
+  port: 8443
+  password: pe7a5mbpln1nqg6l
+  udp: true
+  tls: true
+  sni: arvancloud.ir
+  skip-cert-verify: true
+- name: TROJAN-47.250.84.25
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: TROJAN-104.18.35.86
   type: trojan
   server: 104.18.35.86
@@ -21,7 +38,7 @@ proxies:
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
   tls: true
-  sni: hk.catxstar.com#Farah_VPN-2
+  sni: hk.catxstar.com#Farah_VPN-4
   skip-cert-verify: true
 - name: TROJAN-www.wto.org
   type: trojan
@@ -32,23 +49,6 @@ proxies:
   tls: true
   sni: jiangjc.pages.dev
   skip-cert-verify: true
-- name: TROJAN-47.250.84.25
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: TROJAN-no.krypton.info.tr
-  type: trojan
-  server: no.krypton.info.tr
-  port: 967
-  password: 6b2iIoQyHcLr07x_kB81IfqBsvQ2G7mV
-  udp: true
-  tls: true
-  sni: cbc.ca
-  skip-cert-verify: true
 - name: TROJAN-46.203.233.127
   type: trojan
   server: 46.203.233.127
@@ -56,7 +56,7 @@ proxies:
   password: Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF
   udp: true
   tls: true
-  sni: filesf1c9.static.tv-av.fun#meliproxyy-6
+  sni: filesf1c9.static.tv-av.fun#meliproxyy-7
   skip-cert-verify: false
 - name: TROJAN-90.98.22.163
   type: trojan
@@ -65,29 +65,40 @@ proxies:
   password: A4sQa31D5CAaCPUwgRl81w
   udp: true
   tls: true
-  sni: cdn.akamai.steamstatic.com#meliproxyy-7
+  sni: cdn.akamai.steamstatic.com#meliproxyy-8
+  skip-cert-verify: false
+- name: TROJAN-90.98.22.143
+  type: trojan
+  server: 90.98.22.143
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  tls: true
+  sni: office.net#meliproxyy-9
   skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
+  - TROJAN-62.60.209.6
+  - TROJAN-47.250.84.25
   - TROJAN-104.18.35.86
   - TROJAN-sclass-c2.catcat321.com
   - TROJAN-www.wto.org
-  - TROJAN-47.250.84.25
-  - TROJAN-no.krypton.info.tr
   - TROJAN-46.203.233.127
   - TROJAN-90.98.22.163
+  - TROJAN-90.98.22.143
 - name: Auto
   type: url-test
   proxies:
+  - TROJAN-62.60.209.6
+  - TROJAN-47.250.84.25
   - TROJAN-104.18.35.86
   - TROJAN-sclass-c2.catcat321.com
   - TROJAN-www.wto.org
-  - TROJAN-47.250.84.25
-  - TROJAN-no.krypton.info.tr
   - TROJAN-46.203.233.127
   - TROJAN-90.98.22.163
+  - TROJAN-90.98.22.143
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

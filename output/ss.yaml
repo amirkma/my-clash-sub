@@ -5,24 +5,45 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-102.37.156.224-chacha20
+- name: SS-62.220.121.250-chacha20
   type: ss
-  server: 102.37.156.224
-  port: 44341
+  server: 62.220.121.250
+  port: 8026
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  udp: true
+- name: SS-87.107.112.232-chacha20
+  type: ss
+  server: 87.107.112.232
+  port: 8057
+  cipher: chacha20-ietf-poly1305
+  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  udp: true
+- name: SS-62.220.121.248-chacha20
+  type: ss
+  server: 62.220.121.248
+  port: 8108
+  cipher: chacha20-ietf-poly1305
+  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  udp: true
+- name: SS-62.220.121.254-chacha20
+  type: ss
+  server: 62.220.121.254
+  port: 8009
+  cipher: chacha20-ietf-poly1305
+  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
   udp: true
 - name: SS-82.38.31.162-chacha20
   type: ss
   server: 82.38.31.162
-  port: 44350
+  port: 44329
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - name: SS-108.181.121.170-chacha20
   type: ss
   server: 108.181.121.170
-  port: 44373
+  port: 44350
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
@@ -30,8 +51,22 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-102.37.156.224-chacha20
+  - SS-62.220.121.250-chacha20
+  - SS-87.107.112.232-chacha20
+  - SS-62.220.121.248-chacha20
+  - SS-62.220.121.254-chacha20
   - SS-82.38.31.162-chacha20
   - SS-108.181.121.170-chacha20
+- name: Auto
+  type: url-test
+  proxies:
+  - SS-62.220.121.250-chacha20
+  - SS-87.107.112.232-chacha20
+  - SS-62.220.121.248-chacha20
+  - SS-62.220.121.254-chacha20
+  - SS-82.38.31.162-chacha20
+  - SS-108.181.121.170-chacha20
+  url: http://www.gstatic.com/generate_204
+  interval: 300
 rules:
 - MATCH,PROXY

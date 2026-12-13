@@ -5,67 +5,76 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-62.220.121.250-chacha20
+- name: SS-172.237.73.233-chacha20
   type: ss
-  server: 62.220.121.250
-  port: 8026
+  server: 172.237.73.233
+  port: 10816
   cipher: chacha20-ietf-poly1305
-  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  password: -W2B5aIckISJpMBMz-NaTw
   udp: true
-- name: SS-87.107.112.232-chacha20
+- name: SS-141.98.101.181-aes-128-
   type: ss
-  server: 87.107.112.232
-  port: 8057
-  cipher: chacha20-ietf-poly1305
-  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  server: 141.98.101.181
+  port: 44345
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-- name: SS-62.220.121.248-chacha20
+- name: SS-51.222.12.127-aes-256-
   type: ss
-  server: 62.220.121.248
-  port: 8108
-  cipher: chacha20-ietf-poly1305
-  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  server: 51.222.12.127
+  port: 44548
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
   udp: true
-- name: SS-62.220.121.254-chacha20
+- name: SS-84.247.155.196-aes-256-
   type: ss
-  server: 62.220.121.254
-  port: 8009
-  cipher: chacha20-ietf-poly1305
-  password: Qt4tYwaQB_8X8v_Uca5qhlYtSM1hPUyU
+  server: 84.247.155.196
+  port: 8049
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
   udp: true
-- name: SS-82.38.31.162-chacha20
+- name: SS-141.98.101.178-aes-128-
   type: ss
-  server: 82.38.31.162
-  port: 44329
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  server: 141.98.101.178
+  port: 44358
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-- name: SS-108.181.121.170-chacha20
+- name: SS-51.222.141.125-aes-256-
   type: ss
-  server: 108.181.121.170
-  port: 44350
+  server: 51.222.141.125
+  port: 44565
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: SS-108.181.122.170-chacha20
+  type: ss
+  server: 108.181.122.170
+  port: 44384
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  password: CJmTCCx7Ltud
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-62.220.121.250-chacha20
-  - SS-87.107.112.232-chacha20
-  - SS-62.220.121.248-chacha20
-  - SS-62.220.121.254-chacha20
-  - SS-82.38.31.162-chacha20
-  - SS-108.181.121.170-chacha20
+  - SS-172.237.73.233-chacha20
+  - SS-141.98.101.181-aes-128-
+  - SS-51.222.12.127-aes-256-
+  - SS-84.247.155.196-aes-256-
+  - SS-141.98.101.178-aes-128-
+  - SS-51.222.141.125-aes-256-
+  - SS-108.181.122.170-chacha20
 - name: Auto
   type: url-test
   proxies:
-  - SS-62.220.121.250-chacha20
-  - SS-87.107.112.232-chacha20
-  - SS-62.220.121.248-chacha20
-  - SS-62.220.121.254-chacha20
-  - SS-82.38.31.162-chacha20
-  - SS-108.181.121.170-chacha20
+  - SS-172.237.73.233-chacha20
+  - SS-141.98.101.181-aes-128-
+  - SS-51.222.12.127-aes-256-
+  - SS-84.247.155.196-aes-256-
+  - SS-141.98.101.178-aes-128-
+  - SS-51.222.141.125-aes-256-
+  - SS-108.181.122.170-chacha20
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

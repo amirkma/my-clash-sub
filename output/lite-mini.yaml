@@ -5,261 +5,273 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: TROJAN-de01.node.qixi.best
-  type: trojan
-  server: de01.node.qixi.best
+- name: VLESS-45.95.96.149
+  type: vless
+  server: 45.95.96.149
   port: 443
-  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
+  uuid: f6028ad8-72f3-475e-b779-eefc29d67e57
   udp: true
   tls: true
-  sni: de01.node.qixi.best
-  skip-cert-verify: true
-- name: VLESS-mm-ir1.master-minds.ir
-  type: vless
-  server: mm-ir1.master-minds.ir
-  port: 8443
-  uuid: 22428c22-49d3-4c3d-8636-8e723c94fdb2
-  udp: true
-  tls: true
-  network: tcp
+  network: xhttp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: OZ3R7Mq7jNIeBo_xJa42rymze3CY0BBrjTdiIavyClw
-    fingerprint: chrome
-  sni: speedtest.net
-- name: VLESS-91.98.108.121
-  type: vless
-  server: 91.98.108.121
-  port: 1152
-  uuid: 37b30acd-6479-4289-ab45-d300692aa49c
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
-    fingerprint: chrome
-  sni: in.tradingview.com
-- name: VLESS-82.102.10.131
-  type: vless
-  server: 82.102.10.131
-  port: 8445
-  uuid: c4d352a6-5430-4257-ab43-45444f210b78
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: y2AdR-AYETSqAS-tSKEBfKvOPBe_ZOXSvij9ui6TDgg
-    fingerprint: chrome
-  sni: www.microsoft.com
-- name: VLESS-43.135.22.157
-  type: vless
-  server: 43.135.22.157
-  port: 44305
-  uuid: 7bfb0c9a-7439-41c8-ad1c-cd922b60c958
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
-    fingerprint: chrome
-  sni: dl.google.com
-- name: VLESS-187.55.160.179
-  type: vless
-  server: 187.55.160.179
-  port: 443
-  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
-  udp: true
-  tls: false
-  network: grpc
-  grpc-service-name: lqf494l6wg00q71y
-  sni: alder-fen.cdn.cachefleet.com
-- name: VLESS-47.77.239.41
-  type: vless
-  server: 47.77.239.41
-  port: 443
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-  udp: true
-  tls: false
-  network: tcp
-  sni: 47.77.239.41
-  flow: xtls-rprx-vision
-- name: VLESS-77.83.198.35
-  type: vless
-  server: 77.83.198.35
-  port: 443
-  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    public-key: v2qmORojebzs_Mg2T_9W7akldmEOgJHuvwDE03hNkXc
+    short-id: 7ba297
     fingerprint: firefox
-  sni: 6a64d6t.pl5.hopnode.icu
-- name: TROJAN-159.69.25.32
-  type: trojan
-  server: 159.69.25.32
-  port: 2053
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  udp: true
-  tls: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  skip-cert-verify: true
-- name: VLESS-zirak.rojtan.org
+  sni: cdn-de14.sherlok.bar
+- name: VLESS-46.8.103.211
   type: vless
-  server: zirak.rojtan.org
-  port: 2083
-  uuid: deb702c8-f697-4795-941e-88de2beb01a1
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /ava=jin2&2083
-  ws-headers:
-    Host: jin2.rojtan.org
-  sni: jin2.rojtan.org
-- name: VLESS-130.78.23.12
-  type: vless
-  server: 130.78.23.12
-  port: 443
-  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+  server: 46.8.103.211
+  port: 21297
+  uuid: 52dd1ff8-85c8-4a0c-ab5c-9801236a0006
   udp: true
   tls: false
-  network: tcp
-  sni: de3.global-cdn.org
-  flow: xtls-rprx-vision
-- name: VLESS-portal-usa.peregrine-sub.net
+  network: tcp#GetXConfig-4
+- name: TROJAN-logical-kodiak.otter826.click
+  type: trojan
+  server: logical-kodiak.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  sni: logical-kodiak.otter826.click#GetXConfig-6
+  skip-cert-verify: true
+- name: VLESS-dd.260920-1.kdns.fr
   type: vless
-  server: portal-usa.peregrine-sub.net
-  port: 25037
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: dd.260920-1.kdns.fr
+  port: 443
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  udp: true
+  tls: true
+  network: xhttp
+  sni: dd.260920-1.kdns.fr
+- name: VLESS-38.47.122.54
+  type: vless
+  server: 38.47.122.54
+  port: 13779
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
   udp: true
   tls: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw#meliproxyy-24
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
     fingerprint: firefox
-  sni: portal-usa.peregrine-sub.net
-- name: VLESS-163.128.98.104
-  type: vless
-  server: 163.128.98.104
-  port: 443
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    fingerprint: chrome
-  sni: www.apple.com
-- name: VLESS-216.57.105.110
-  type: vless
-  server: 216.57.105.110
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-  sni: nl2.nfnpx.online
-- name: VLESS-135.126.21.141
-  type: vless
-  server: 135.126.21.141
-  port: 47443
-  uuid: 976f82d9-0e6b-40ed-9c09-cafd06c4bc98
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8
-    fingerprint: chrome
-  sni: tg.mech-pro.online
-- name: VLESS-185.121.179.122
-  type: vless
-  server: 185.121.179.122
-  port: 443
-  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
-    fingerprint: chrome
-  sni: de.stream-node6.com
-- name: VLESS-DEONE.zqpm.ir
-  type: vless
-  server: DEONE.zqpm.ir
-  port: 22421
-  uuid: e22e58e8-6834-4d09-896f-b49e0099062c
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo
-    fingerprint: chrome
-  sni: yahoo.com
-- name: 'Channel : @proxy_kafee-31'
+  sni: tesla.com
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-11
   type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  server: 67.220.74.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   network: tcp
+- name: 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-12
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  type: vmess
+  server: 38.91.106.182
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-14
+  type: vmess
+  server: 162.251.62.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-15
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-16
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-17
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-159.89.87.21
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    fingerprint: chrome
+  sni: aws.amazon.com
+- name: VLESS-45.129.242.56
+  type: vless
+  server: 45.129.242.56
+  port: 443
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+    fingerprint: chrome
+  sni: www.cloudflare.com
+- name: VLESS-www.gov.se
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-20
+  ws-headers:
+    Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  sni: www.gov.se
+- name: VLESS-194.116.236.75
+  type: vless
+  server: 194.116.236.75
+  port: 443
+  uuid: 4c4bf903-6049-4d37-b0e4-1addc0b5e5ff
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI
+    short-id: 12afe21
+    fingerprint: chrome
+  sni: origin-www.amazon.com
+- name: VLESS-31.76.39.74
+  type: vless
+  server: 31.76.39.74
+  port: 443
+  uuid: e91a08fa-f796-45e9-a55d-a9c814ccb556
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2kMtZ2qV1FEFz32rxNy36YhgkogRnwtufucgy0drrSw
+    fingerprint: chrome
+  sni: dol.roytg.com
+- name: VLESS-dev.rivenbrook.com
+  type: vless
+  server: dev.rivenbrook.com
+  port: 22
+  uuid: 15b780c4-0df0-00ff-8a36-677f1017dd81
+  udp: true
+  tls: false
+  network: tcp#meliproxyy-23
+- name: VLESS-94.158.245.25
+  type: vless
+  server: 94.158.245.25
+  port: 8443
+  uuid: ff0e3201-aee0-4bde-8f9a-ec948e289ebe
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0
+    fingerprint: firefox
+  sni: it.nvidia.com
+- name: VLESS-dr.lezzatflow.ir
+  type: vless
+  server: dr.lezzatflow.ir
+  port: 8080
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+  udp: true
+  tls: true
+  network: tcp
+  sni: direct.tkteam-shop.com#meliproxyy-25
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - TROJAN-de01.node.qixi.best
-  - VLESS-mm-ir1.master-minds.ir
-  - VLESS-91.98.108.121
-  - VLESS-82.102.10.131
-  - VLESS-43.135.22.157
-  - VLESS-187.55.160.179
-  - VLESS-47.77.239.41
-  - VLESS-77.83.198.35
-  - TROJAN-159.69.25.32
-  - VLESS-zirak.rojtan.org
-  - VLESS-130.78.23.12
-  - VLESS-portal-usa.peregrine-sub.net
-  - VLESS-163.128.98.104
-  - VLESS-216.57.105.110
-  - VLESS-135.126.21.141
-  - VLESS-185.121.179.122
-  - VLESS-DEONE.zqpm.ir
-  - 'Channel : @proxy_kafee-31'
+  - VLESS-45.95.96.149
+  - VLESS-46.8.103.211
+  - TROJAN-logical-kodiak.otter826.click
+  - VLESS-dd.260920-1.kdns.fr
+  - VLESS-38.47.122.54
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-11
+  - 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-12
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-14
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-15
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-16
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-17
+  - VLESS-159.89.87.21
+  - VLESS-45.129.242.56
+  - VLESS-www.gov.se
+  - VLESS-194.116.236.75
+  - VLESS-31.76.39.74
+  - VLESS-dev.rivenbrook.com
+  - VLESS-94.158.245.25
+  - VLESS-dr.lezzatflow.ir
 - name: Auto
   type: url-test
   proxies:
-  - TROJAN-de01.node.qixi.best
-  - VLESS-mm-ir1.master-minds.ir
-  - VLESS-91.98.108.121
-  - VLESS-82.102.10.131
-  - VLESS-43.135.22.157
-  - VLESS-187.55.160.179
-  - VLESS-47.77.239.41
-  - VLESS-77.83.198.35
-  - TROJAN-159.69.25.32
-  - VLESS-zirak.rojtan.org
-  - VLESS-130.78.23.12
-  - VLESS-portal-usa.peregrine-sub.net
-  - VLESS-163.128.98.104
-  - VLESS-216.57.105.110
-  - VLESS-135.126.21.141
-  - VLESS-185.121.179.122
-  - VLESS-DEONE.zqpm.ir
-  - 'Channel : @proxy_kafee-31'
+  - VLESS-45.95.96.149
+  - VLESS-46.8.103.211
+  - TROJAN-logical-kodiak.otter826.click
+  - VLESS-dd.260920-1.kdns.fr
+  - VLESS-38.47.122.54
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-11
+  - 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-12
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-14
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-15
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-16
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-17
+  - VLESS-159.89.87.21
+  - VLESS-45.129.242.56
+  - VLESS-www.gov.se
+  - VLESS-194.116.236.75
+  - VLESS-31.76.39.74
+  - VLESS-dev.rivenbrook.com
+  - VLESS-94.158.245.25
+  - VLESS-dr.lezzatflow.ir
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

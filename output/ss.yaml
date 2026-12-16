@@ -5,41 +5,68 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-198.98.53.130-chacha20
+- name: SS-136.176.66.193-chacha20
   type: ss
-  server: 198.98.53.130
-  port: 44346
+  server: 136.176.66.193
+  port: 44334
   cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  password: SWBJ2eOCrLJkAAA
   udp: true
-- name: SS-15.204.247.244-aes-256-
+- name: SS-141.98.101.182-aes-128-
   type: ss
-  server: 15.204.247.244
-  port: 44352
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  server: 141.98.101.182
+  port: 44341
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: SS-66.163.117.245-chacha20
+  type: ss
+  server: 66.163.117.245
+  port: 44342
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: SS-uk.fusetea.ir-chacha20
+  type: ss
+  server: uk.fusetea.ir
+  port: 15444
+  cipher: chacha20-ietf-poly1305
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  udp: true
+- name: SS-141.98.101.179-aes-128-
+  type: ss
+  server: 141.98.101.179
+  port: 44347
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
 - name: SS-102.37.156.224-chacha20
   type: ss
   server: 102.37.156.224
-  port: 44354
+  port: 44386
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: SS-82.38.31.162-chacha20
-  type: ss
-  server: 82.38.31.162
-  port: 44397
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-198.98.53.130-chacha20
-  - SS-15.204.247.244-aes-256-
+  - SS-136.176.66.193-chacha20
+  - SS-141.98.101.182-aes-128-
+  - SS-66.163.117.245-chacha20
+  - SS-uk.fusetea.ir-chacha20
+  - SS-141.98.101.179-aes-128-
   - SS-102.37.156.224-chacha20
-  - SS-82.38.31.162-chacha20
+- name: Auto
+  type: url-test
+  proxies:
+  - SS-136.176.66.193-chacha20
+  - SS-141.98.101.182-aes-128-
+  - SS-66.163.117.245-chacha20
+  - SS-uk.fusetea.ir-chacha20
+  - SS-141.98.101.179-aes-128-
+  - SS-102.37.156.224-chacha20
+  url: http://www.gstatic.com/generate_204
+  interval: 300
 rules:
 - MATCH,PROXY

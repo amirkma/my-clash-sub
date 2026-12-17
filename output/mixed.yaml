@@ -5,9 +5,9 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
+- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
   type: vmess
-  server: 95.173.217.122
+  server: 38.107.226.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,11 +15,99 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: VLESS-144.31.172.12
+- name: VLESS-port.zorfel.ir
   type: vless
-  server: 144.31.172.12
+  server: port.zorfel.ir
+  port: 2028
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: CM3YqlwKhYMy5P_F7ikQjYjm8hdCaBD2uYY8_AV0C20
+    fingerprint: chrome
+  sni: aparat.com
+- name: VLESS-xray2.rocket-x0net.com
+  type: vless
+  server: xray2.rocket-x0net.com
+  port: 37225
+  uuid: 322aed00-af0a-4598-aa7b-eb856dbb80f3
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 49zu90bynSWP6ohnET3OqWVkTwlZx7KoyzTEHj8C7mM
+    fingerprint: chrome
+  sni: weatherunderground.com
+- name: VLESS-94.74.111.192
+  type: vless
+  server: 94.74.111.192
+  port: 443
+  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+    fingerprint: firefox
+  sni: dl.google.com
+- name: VLESS-194.77.69.132
+  type: vless
+  server: 194.77.69.132
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: FvLfKSHg-IuXqNk70I9GcP19Xib0NjEkJjfjdUjw0WI
+    fingerprint: qq
+  sni: calls4.digritallol.com
+- name: VLESS-79.127.141.110
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
+  sni: cloudflare.com
+- name: TROJAN-104.18.43.174
+  type: trojan
+  server: 104.18.43.174
+  port: 443
+  password: xhl549341
+  udp: true
+  tls: true
+  sni: tro.baiyi.cloudns.org#GetXConfig-19
+  skip-cert-verify: false
+- name: VLESS-82.152.192.30
+  type: vless
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
+  sni: cloudflare.com
+- name: VLESS-140.225.209.136
+  type: vless
+  server: 140.225.209.136
   port: 24443
-  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
   udp: true
   tls: true
   network: tcp
@@ -28,235 +116,165 @@ proxies:
     public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
     fingerprint: firefox
   sni: cdn.onecloudstream.com
-- name: VLESS-baseshield.comparecarprices.org
+- name: VLESS-159.112.235.52
   type: vless
-  server: baseshield.comparecarprices.org
-  port: 443
-  uuid: fb29fb77-c176-4c1d-aa0a-3a31895fe9dc
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /media/ws/
-  sni: baseshield.comparecarprices.org#GetXConfig-5
-- name: VLESS-144.31.63.56
-  type: vless
-  server: 144.31.63.56
-  port: 8444
-  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
-    fingerprint: edge
-  sni: anima.ragnarok-it.ru
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  type: vmess
-  server: 169.197.140.227
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  type: vmess
-  server: 173.208.207.210
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  type: vmess
-  server: 38.114.120.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-95.182.84.178
-  type: vless
-  server: 95.182.84.178
-  port: 8443
-  uuid: bfda861c-6a30-4f42-ba6c-0dc4867b7a78
-  udp: true
-  tls: true
-  network: tcp#GetXConfig-15
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: f5cC50xrKx1-6URw9wI5-d_0wzch55QiBzaLwh0iwyI
-    short-id: ee0acf
-    fingerprint: chrome
-  sni: old.www.cloudflare.com
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  type: vmess
-  server: 162.251.60.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  type: vmess
-  server: 172.252.128.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  type: vmess
-  server: 202.50.253.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  type: vmess
-  server: 212.60.154.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  type: vmess
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  type: vmess
-  server: 40.160.12.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-game.celvixo.ir
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 59402ad1-9391-4979-ae65-f70a8f207e0b
-  udp: true
-  tls: false
-  network: ws#GetXConfig-31
-- name: VLESS-104.17.138.33
-  type: vless
-  server: 104.17.138.33
+  server: 159.112.235.52
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   network: ws
   ws-headers:
-    Host: site.check-looks.space#GetXConfig-33
-  sni: site.check-looks.space
-- name: VLESS-104.17.157.48
+    Host: site.check-looks.space
+  sni: site.check-looks.space#GetXConfig-24
+- name: VLESS-ee22.tcpdoor.net
   type: vless
-  server: 104.17.157.48
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: ee22.tcpdoor.net
+  port: 443
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
   udp: true
   tls: true
   network: ws
-  ws-headers:
-    Host: site.check-looks.space#GetXConfig-35
-  sni: site.check-looks.space
-- name: VLESS-185.179.153.14
+  ws-path: /ws
+  sni: ee22.tcpdoor.net#GetXConfig-26
+- name: VLESS-64.204.147.70
   type: vless
-  server: 185.179.153.14
-  port: 14428
-  uuid: 08b386e5-4a71-43dc-b2e3-76ca18b25b69
+  server: 64.204.147.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: tcp#GetXConfig-37
+  network: tcp#GetXConfig-28
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: Obzq_KwK54PEw6Bb9JcIjkb98mj624YQ3lx-9yxJWDE
-    short-id: '02'
-    fingerprint: chrome
-  sni: google.com
-- name: VLESS-185.86.147.158
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+  sni: cloudflare.com
+- name: VLESS-178.208.178.7
   type: vless
-  server: 185.86.147.158
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  server: 178.208.178.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: ws
-  ws-path: /ws?x=w-ysyghu
-  ws-headers:
-    Host: volga-snabservice.ru
-  sni: volga-snabservice.ru#GetXConfig-39
-- name: VLESS-95.174.68.188
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  network: ws
-  ws-path: /vless#Farah_VPN-41
-  ws-headers:
-    Host: 95.174.68.188
-  sni: 95.174.68.188
-- name: SS-51.222.141.125-aes-256-
+  network: tcp#GetXConfig-30
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+  sni: cloudflare.com
+- name: SS-108.181.121.170-chacha20
   type: ss
-  server: 51.222.141.125
-  port: 44545
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-52
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: SS-108.181.122.170-chacha20
-  type: ss
-  server: 108.181.122.170
-  port: 44355
+  server: 108.181.121.170
+  port: 44341
   cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
+  password: qItG8SueYQcP
   udp: true
-- name: SS-141.98.101.178-aes-128-
-  type: ss
-  server: 141.98.101.178
-  port: 44359
-  cipher: aes-128-gcm
-  password: shadowsocks
+- name: VLESS-47.77.239.41
+  type: vless
+  server: 47.77.239.41
+  port: 443
+  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
   udp: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-73
+  tls: false
+  network: tcp
+  sni: 47.77.239.41
+  flow: xtls-rprx-vision
+- name: VLESS-187.55.160.179
+  type: vless
+  server: 187.55.160.179
+  port: 443
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  udp: true
+  tls: false
+  network: grpc
+  grpc-service-name: lqf494l6wg00q71y
+  sni: alder-fen.cdn.cachefleet.com
+- name: VLESS-140.225.209.173
+  type: vless
+  server: 140.225.209.173
+  port: 2083
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /vless-ws#Farah_VPN-45
+  sni: speedtestmark.com
+- name: VLESS-144.31.174.7
+  type: vless
+  server: 144.31.174.7
+  port: 2083
+  uuid: 07366ea6-4e9c-4ed9-a897-e0854ad69151
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /vless-ws#Farah_VPN-46
+  sni: onecloudstream.com
+- name: VLESS-13.140.56.100
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /vless#Farah_VPN-57
+  ws-headers:
+    Host: 13.140.56.100
+- name: VLESS-lay-prairie-corporation-lines.trycloudflare.com
+  type: vless
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /AXiiovrXQp#Farah_VPN-58
+  ws-headers:
+    Host: lay-prairie-corporation-lines.trycloudflare.com
+  sni: lay-prairie-corporation-lines.trycloudflare.com
+- name: VLESS-47.251.108.158
+  type: vless
+  server: 47.251.108.158
+  port: 443
+  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
+    fingerprint: chrome
+  sni: www.cloudflare.com
+- name: VLESS-150.95.109.109
+  type: vless
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-179.254.166.7
+  type: vless
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  udp: true
+  tls: false
+  network: grpc
+  grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  sni: slotsecondary.cleanfoodshop.org
+- name: VLESS-138.124.86.230
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  udp: true
+  tls: false
+  network: grpc
+  grpc-service-name: 138-124-86-230-sslip-io
+  sni: 138-124-86-230.sslip.io
+- name: 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰-83
   type: vmess
-  server: 82.153.62.35
+  server: 87.83.171.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -264,9 +282,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-74
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-84
   type: vmess
-  server: 79.127.141.119
+  server: 79.127.141.120
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -274,19 +292,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-75
+- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-85
   type: vmess
-  server: 91.134.35.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-76
-  type: vmess
-  server: 91.134.35.39
+  server: 151.247.78.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -294,49 +302,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-77
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-96
   type: vmess
-  server: 91.134.54.237
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-88
-  type: vmess
-  server: 38.114.120.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-89
-  type: vmess
-  server: 149.34.243.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-90
-  type: vmess
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-91
-  type: vmess
-  server: 212.60.154.15
+  server: 64.204.147.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -344,9 +312,19 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-92
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-97
   type: vmess
-  server: 89.222.112.196
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-98
+  type: vmess
+  server: 172.99.189.60
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -354,9 +332,19 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-93
+- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-99
   type: vmess
-  server: 172.111.36.149
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-100
+  type: vmess
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -364,79 +352,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-94
+- name: 🇵🇹 Join+Telegram:@Farah_VPN 🇵🇹-101
   type: vmess
-  server: 66.163.114.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-95
-  type: vmess
-  server: 172.111.36.205
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-96
-  type: vmess
-  server: 216.152.155.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-107
-  type: vmess
-  server: 95.173.217.122
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-108
-  type: vmess
-  server: 162.251.60.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-109
-  type: vmess
-  server: 38.22.17.16
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-110
-  type: vmess
-  server: 38.91.107.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-111
-  type: vmess
-  server: 173.208.207.210
+  server: 185.222.203.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -446,7 +364,7 @@ proxies:
   network: tcp
 - name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-112
   type: vmess
-  server: 169.197.140.227
+  server: 38.121.43.39
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -456,7 +374,47 @@ proxies:
   network: tcp
 - name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-113
   type: vmess
-  server: 172.252.128.42
+  server: 167.88.62.9
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-114
+  type: vmess
+  server: 167.88.62.68
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-115
+  type: vmess
+  server: 38.107.226.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
+  type: vmess
+  server: 38.68.135.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-117
+  type: vmess
+  server: 154.47.19.45
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -464,9 +422,19 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-124
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-128
   type: vmess
-  server: 40.160.12.168
+  server: 38.121.43.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-129
+  type: vmess
+  server: 216.152.149.160
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -474,9 +442,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-125
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-130
   type: vmess
-  server: 152.233.20.225
+  server: 139.64.165.6
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -484,9 +452,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-126
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-131
   type: vmess
-  server: 178.93.212.170
+  server: 38.22.17.112
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -494,22 +462,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: VLESS-43.155.208.90
-  type: vless
-  server: 43.155.208.90
-  port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    fingerprint: firefox
-  sni: w.fugui.us
-- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-138
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-132
   type: vmess
-  server: 202.50.253.33
+  server: 207.210.125.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -517,9 +472,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-139
+- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-133
   type: vmess
-  server: 38.91.101.201
+  server: 185.204.92.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -527,133 +482,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-140
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-134
   type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-path: /
-- name: VLESS-104.16.240.35
-  type: vless
-  server: 104.16.240.35
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-141
-  ws-headers:
-    Host: senflarelink-node-p6rbgp.pages.dev
-  sni: senflarelink-node-p6rbgp.pages.dev
-- name: VLESS-cdns.doon.eu.org
-  type: vless
-  server: cdns.doon.eu.org
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-142
-  ws-headers:
-    Host: senflarelink-node-pytprb.pages.dev
-  sni: senflarelink-node-pytprb.pages.dev
-- name: VLESS-104.16.240.57
-  type: vless
-  server: 104.16.240.57
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-143
-  ws-headers:
-    Host: senflarelink-node-8cgpqq.pages.dev
-  sni: senflarelink-node-8cgpqq.pages.dev
-- name: 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-154
-  type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-155
-  type: vmess
-  server: 82.153.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-cloud-de01.dynv6.net
-  type: vless
-  server: cloud-de01.dynv6.net
-  port: 443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    fingerprint: chrome
-  sni: tradingview.com
-- name: VLESS-79.182.72.1
-  type: vless
-  server: 79.182.72.1
-  port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    fingerprint: firefox
-  sni: 4d4f0et.ee5.safetunn.shop
-- name: VLESS-162.159.197.1
-  type: vless
-  server: 162.159.197.1
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-158
-  ws-headers:
-    Host: senflarelink-node-vg9nl7.pages.dev
-  sni: senflarelink-node-vg9nl7.pages.dev
-- name: TROJAN-op.bcv1.com
-  type: trojan
-  server: op.bcv1.com
-  port: 11000
-  password: 38208e6f-9957-403d-a363-ab64e9664262
-  udp: true
-  tls: true
-  sni: www.biliimg.com#Farah_VPN-159
-  skip-cert-verify: true
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-169
-  type: vmess
-  server: 91.134.35.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-170
-  type: vmess
-  server: 91.134.35.39
+  server: 151.245.168.3
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -661,9 +492,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-171
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-135
   type: vmess
-  server: 38.114.120.212
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -671,316 +502,10 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-172
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-136
   type: vmess
-  server: 149.34.243.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-173
-  type: vmess
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-174
-  type: vmess
-  server: 212.60.154.15
+  server: 178.93.212.150
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-175
-  type: vmess
-  server: 89.222.112.196
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-176
-  type: vmess
-  server: 172.111.36.149
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-177
-  type: vmess
-  server: 66.163.114.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-178
-  type: vmess
-  server: 172.111.36.205
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-189
-  type: vmess
-  server: 216.152.155.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-190
-  type: vmess
-  server: 95.173.217.122
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-191
-  type: vmess
-  server: 162.251.60.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-192
-  type: vmess
-  server: 38.22.17.16
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-193
-  type: vmess
-  server: 38.91.107.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-194
-  type: vmess
-  server: 173.208.207.210
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-195
-  type: vmess
-  server: 169.197.140.227
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
-  type: vmess
-  server: 172.252.128.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
-  type: vmess
-  server: 40.160.12.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-198
-  type: vmess
-  server: 202.50.253.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-209
-  type: vmess
-  server: 172.236.252.162
-  port: 443
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: VLESS-66.70.179.198
-  type: vless
-  server: 66.70.179.198
-  port: 2053
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU
-    fingerprint: firefox
-  sni: www.google.com
-- name: VLESS-104.16.243.52
-  type: vless
-  server: 104.16.243.52
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-211
-  ws-headers:
-    Host: senflarelink-node-muy1en.pages.dev
-  sni: senflarelink-node-muy1en.pages.dev
-- name: VLESS-196.196.148.85
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    fingerprint: firefox
-  sni: 5d0319t.nl7.h1clayd.click
-- name: VLESS-104.16.240.59
-  type: vless
-  server: 104.16.240.59
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-213
-  ws-headers:
-    Host: senflarelink-node-6kmkbc.pages.dev
-  sni: senflarelink-node-6kmkbc.pages.dev
-- name: TROJAN-www.wto.org
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  tls: true
-  sni: jiangjc.pages.dev
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-224
-  type: vmess
-  server: 23.150.152.65
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-225
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: VLESS-104.16.243.154
-  type: vless
-  server: 104.16.243.154
-  port: 443
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#Farah_VPN-226
-  ws-headers:
-    Host: senflarelink-node-0oycgn.pages.dev
-  sni: senflarelink-node-0oycgn.pages.dev
-- name: VLESS-13.141.51.162
-  type: vless
-  server: 13.141.51.162
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#Farah_VPN-227
-    fingerprint: firefox
-  sni: 55661dt.nl9.hopnode.icu
-- name: VLESS-ov-france1.09vpn.com
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  udp: true
-  tls: false
-  network: ws
-  ws-path: /vless/#Farah_VPN-228
-  ws-headers:
-    Host: ov-france1.09vpn.com
-  sni: ov-france1.09vpn.com
-- name: VLESS-165.231.104.218
-  type: vless
-  server: 165.231.104.218
-  port: 8443
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  udp: true
-  tls: false
-  network: tcp
-  sni: api-v2.adhara.gripe
-  flow: xtls-rprx-vision
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-240
-  type: vmess
-  server: 38.64.138.84
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -994,11 +519,31 @@ proxies:
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
   tls: true
-  sni: hk.catxstar.com#Farah_VPN-241
+  sni: hk.catxstar.com#Farah_VPN-137
   skip-cert-verify: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-251
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-147
   type: vmess
-  server: 79.127.141.119
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: raw
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-148
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-149
+  type: vmess
+  server: 212.60.154.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1006,251 +551,710 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-252
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
   type: vmess
-  server: 91.134.54.237
-  port: 1270
+  server: 207.210.125.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-253
-  type: vmess
-  server: 38.91.101.201
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-216.106.187.170
+- name: VLESS-104.21.84.217
   type: vless
-  server: 216.106.187.170
+  server: 104.21.84.217
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   udp: true
-  tls: false
+  tls: true
+  network: ws
+  ws-path: /ws#Farah_VPN-151
+  ws-headers:
+    Host: ws.holograms.media
+  sni: ws.holograms.media
+- name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-162
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
   network: tcp
-  sni: kuruish.org
-- name: VLESS-node-uk.connectsuite.org
+- name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-163
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-164
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: TROJAN-f01.fzvip1.com
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  udp: true
+  tls: true
+  sni: www.biliimg.com#Farah_VPN-165
+  skip-cert-verify: true
+- name: 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-175
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼-176
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-177
+  type: vmess
+  server: 79.127.141.120
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-178
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-179
+  type: vmess
+  server: 64.204.147.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-180
+  type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-static.237.152.62.46.clients.your-server.de
   type: vless
-  server: node-uk.connectsuite.org
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
   tls: false
   network: tcp
-  sni: node-uk.connectsuite.org
+- name: VLESS-179.254.166.3
+  type: vless
+  server: 179.254.166.3
+  port: 443
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  udp: true
+  tls: false
+  network: grpc
+  grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  sni: graphregion.cleanfoodshop.org
+- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-193
+  type: vmess
+  server: 172.99.189.60
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-194
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-195
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
+  type: vmess
+  server: 38.121.43.39
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
+  type: vmess
+  server: 167.88.62.9
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-198
+  type: vmess
+  server: 167.88.62.68
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-199
+  type: vmess
+  server: 38.107.226.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-200
+  type: vmess
+  server: 38.68.135.46
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-201
+  type: vmess
+  server: 38.121.43.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-202
+  type: vmess
+  server: 216.152.149.160
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-213
+  type: vmess
+  server: 38.22.17.112
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-214
+  type: vmess
+  server: 207.210.125.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-215
+  type: vmess
+  server: 185.204.92.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇳🇵 Join+Telegram:@Farah_VPN 🇳🇵-216
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇵🇱 Join+Telegram:@Farah_VPN 🇵🇱-217
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇵🇭 Join+Telegram:@Farah_VPN 🇵🇭-218
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇱🇻 Join+Telegram:@Farah_VPN 🇱🇻-219
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-104.16.148.244
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-220
+  ws-headers:
+    Host: free.nadun.store
+- name: VLESS-152.69.226.63
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-221
+- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-232
+  type: vmess
+  server: 149.22.91.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-233
+  type: vmess
+  server: 161.123.241.15
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-234
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-235
+  type: vmess
+  server: 23.157.40.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇧🇬 Join+Telegram:@Farah_VPN 🇧🇬-236
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-www.gov.se
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-237
+  ws-headers:
+    Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  sni: www.gov.se
+- name: VLESS-38.145.220.193
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    fingerprint: firefox
+  sni: www.cloudflare.com
+- name: TROJAN-104.18.35.86
+  type: trojan
+  server: 104.18.35.86
+  port: 2096
+  password: '123456'
+  udp: true
+  tls: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  skip-cert-verify: true
+- name: VLESS-82.148.230.250
+  type: vless
+  server: 82.148.230.250
+  port: 443
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    fingerprint: chrome
+  sni: www.apple.com
+- name: VLESS-149.88.106.72
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
+  sni: cloudflare.com
+- name: VLESS-104.26.14.111
+  type: vless
+  server: 104.26.14.111
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /novels/torrent/teacher/pasargadcofp=firefox
+  ws-headers:
+    Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: VLESS-57.129.131.200
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-82.118.16.187
+  type: vless
+  server: 82.118.16.187
+  port: 443
+  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU#Farah_VPN-253
+    fingerprint: chrome
+  sni: www.cloudflare.com
+- name: VLESS-45.144.112.55
+  type: vless
+  server: 45.144.112.55
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    fingerprint: chrome
+  sni: yahoo.com
+- name: VLESS-95.174.68.188
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /vless#Farah_VPN-265
+  ws-headers:
+    Host: 95.174.68.188
+  sni: 95.174.68.188
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
-  - VLESS-144.31.172.12
-  - VLESS-baseshield.comparecarprices.org
-  - VLESS-144.31.63.56
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  - 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  - VLESS-95.182.84.178
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  - 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  - 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  - VLESS-game.celvixo.ir
-  - VLESS-104.17.138.33
-  - VLESS-104.17.157.48
-  - VLESS-185.179.153.14
-  - VLESS-185.86.147.158
-  - VLESS-95.174.68.188
-  - SS-51.222.141.125-aes-256-
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-52
-  - SS-108.181.122.170-chacha20
-  - SS-141.98.101.178-aes-128-
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-73
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-74
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-75
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-76
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-77
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-88
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-89
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-90
-  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-91
-  - 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-92
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-93
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-94
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-95
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-96
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-107
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-108
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-109
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-110
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-111
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+  - VLESS-port.zorfel.ir
+  - VLESS-xray2.rocket-x0net.com
+  - VLESS-94.74.111.192
+  - VLESS-194.77.69.132
+  - VLESS-79.127.141.110
+  - TROJAN-104.18.43.174
+  - VLESS-82.152.192.30
+  - VLESS-140.225.209.136
+  - VLESS-159.112.235.52
+  - VLESS-ee22.tcpdoor.net
+  - VLESS-64.204.147.70
+  - VLESS-178.208.178.7
+  - SS-108.181.121.170-chacha20
+  - VLESS-47.77.239.41
+  - VLESS-187.55.160.179
+  - VLESS-140.225.209.173
+  - VLESS-144.31.174.7
+  - VLESS-13.140.56.100
+  - VLESS-lay-prairie-corporation-lines.trycloudflare.com
+  - VLESS-47.251.108.158
+  - VLESS-150.95.109.109
+  - VLESS-179.254.166.7
+  - VLESS-138.124.86.230
+  - 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰-83
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-84
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-85
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-96
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-97
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-98
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-99
+  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-100
+  - 🇵🇹 Join+Telegram:@Farah_VPN 🇵🇹-101
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-112
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-113
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-124
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-125
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-126
-  - VLESS-43.155.208.90
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-138
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-139
-  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-140
-  - VLESS-104.16.240.35
-  - VLESS-cdns.doon.eu.org
-  - VLESS-104.16.240.57
-  - 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-154
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-155
-  - VLESS-cloud-de01.dynv6.net
-  - VLESS-79.182.72.1
-  - VLESS-162.159.197.1
-  - TROJAN-op.bcv1.com
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-169
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-170
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-171
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-172
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-173
-  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-174
-  - 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-175
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-176
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-177
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-178
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-189
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-190
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-191
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-192
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-193
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-194
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-195
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-114
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-115
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
+  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-117
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-128
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-129
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-130
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-131
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-132
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-133
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-134
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-135
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-136
+  - TROJAN-sclass-c2.catcat321.com
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-147
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-148
+  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-149
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
+  - VLESS-104.21.84.217
+  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-162
+  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-163
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-164
+  - TROJAN-f01.fzvip1.com
+  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-175
+  - 🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼-176
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-177
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-178
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-179
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-180
+  - VLESS-static.237.152.62.46.clients.your-server.de
+  - VLESS-179.254.166.3
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-193
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-194
+  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-195
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-198
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-209
-  - VLESS-66.70.179.198
-  - VLESS-104.16.243.52
-  - VLESS-196.196.148.85
-  - VLESS-104.16.240.59
-  - TROJAN-www.wto.org
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-224
-  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-225
-  - VLESS-104.16.243.154
-  - VLESS-13.141.51.162
-  - VLESS-ov-france1.09vpn.com
-  - VLESS-165.231.104.218
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-240
-  - TROJAN-sclass-c2.catcat321.com
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-251
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-252
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-253
-  - VLESS-216.106.187.170
-  - VLESS-node-uk.connectsuite.org
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-198
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-199
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-200
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-201
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-202
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-213
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-214
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-215
+  - 🇳🇵 Join+Telegram:@Farah_VPN 🇳🇵-216
+  - 🇵🇱 Join+Telegram:@Farah_VPN 🇵🇱-217
+  - 🇵🇭 Join+Telegram:@Farah_VPN 🇵🇭-218
+  - 🇱🇻 Join+Telegram:@Farah_VPN 🇱🇻-219
+  - VLESS-104.16.148.244
+  - VLESS-152.69.226.63
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-232
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-233
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-234
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-235
+  - 🇧🇬 Join+Telegram:@Farah_VPN 🇧🇬-236
+  - VLESS-www.gov.se
+  - VLESS-38.145.220.193
+  - TROJAN-104.18.35.86
+  - VLESS-82.148.230.250
+  - VLESS-149.88.106.72
+  - VLESS-104.26.14.111
+  - VLESS-57.129.131.200
+  - VLESS-82.118.16.187
+  - VLESS-45.144.112.55
+  - VLESS-95.174.68.188
 - name: Auto
   type: url-test
   proxies:
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
-  - VLESS-144.31.172.12
-  - VLESS-baseshield.comparecarprices.org
-  - VLESS-144.31.63.56
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  - 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  - VLESS-95.182.84.178
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  - 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  - 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  - VLESS-game.celvixo.ir
-  - VLESS-104.17.138.33
-  - VLESS-104.17.157.48
-  - VLESS-185.179.153.14
-  - VLESS-185.86.147.158
-  - VLESS-95.174.68.188
-  - SS-51.222.141.125-aes-256-
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-52
-  - SS-108.181.122.170-chacha20
-  - SS-141.98.101.178-aes-128-
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-73
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-74
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-75
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-76
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-77
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-88
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-89
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-90
-  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-91
-  - 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-92
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-93
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-94
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-95
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-96
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-107
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-108
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-109
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-110
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-111
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+  - VLESS-port.zorfel.ir
+  - VLESS-xray2.rocket-x0net.com
+  - VLESS-94.74.111.192
+  - VLESS-194.77.69.132
+  - VLESS-79.127.141.110
+  - TROJAN-104.18.43.174
+  - VLESS-82.152.192.30
+  - VLESS-140.225.209.136
+  - VLESS-159.112.235.52
+  - VLESS-ee22.tcpdoor.net
+  - VLESS-64.204.147.70
+  - VLESS-178.208.178.7
+  - SS-108.181.121.170-chacha20
+  - VLESS-47.77.239.41
+  - VLESS-187.55.160.179
+  - VLESS-140.225.209.173
+  - VLESS-144.31.174.7
+  - VLESS-13.140.56.100
+  - VLESS-lay-prairie-corporation-lines.trycloudflare.com
+  - VLESS-47.251.108.158
+  - VLESS-150.95.109.109
+  - VLESS-179.254.166.7
+  - VLESS-138.124.86.230
+  - 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰-83
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-84
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-85
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-96
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-97
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-98
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-99
+  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-100
+  - 🇵🇹 Join+Telegram:@Farah_VPN 🇵🇹-101
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-112
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-113
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-124
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-125
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-126
-  - VLESS-43.155.208.90
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-138
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-139
-  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-140
-  - VLESS-104.16.240.35
-  - VLESS-cdns.doon.eu.org
-  - VLESS-104.16.240.57
-  - 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-154
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-155
-  - VLESS-cloud-de01.dynv6.net
-  - VLESS-79.182.72.1
-  - VLESS-162.159.197.1
-  - TROJAN-op.bcv1.com
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-169
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-170
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-171
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-172
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-173
-  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-174
-  - 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-175
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-176
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-177
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-178
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-189
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-190
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-191
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-192
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-193
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-194
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-195
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-114
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-115
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
+  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-117
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-128
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-129
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-130
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-131
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-132
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-133
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-134
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-135
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-136
+  - TROJAN-sclass-c2.catcat321.com
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-147
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-148
+  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-149
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
+  - VLESS-104.21.84.217
+  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-162
+  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-163
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-164
+  - TROJAN-f01.fzvip1.com
+  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-175
+  - 🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼-176
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-177
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-178
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-179
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-180
+  - VLESS-static.237.152.62.46.clients.your-server.de
+  - VLESS-179.254.166.3
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-193
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-194
+  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-195
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-198
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-209
-  - VLESS-66.70.179.198
-  - VLESS-104.16.243.52
-  - VLESS-196.196.148.85
-  - VLESS-104.16.240.59
-  - TROJAN-www.wto.org
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-224
-  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-225
-  - VLESS-104.16.243.154
-  - VLESS-13.141.51.162
-  - VLESS-ov-france1.09vpn.com
-  - VLESS-165.231.104.218
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-240
-  - TROJAN-sclass-c2.catcat321.com
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-251
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-252
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-253
-  - VLESS-216.106.187.170
-  - VLESS-node-uk.connectsuite.org
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-198
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-199
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-200
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-201
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-202
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-213
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-214
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-215
+  - 🇳🇵 Join+Telegram:@Farah_VPN 🇳🇵-216
+  - 🇵🇱 Join+Telegram:@Farah_VPN 🇵🇱-217
+  - 🇵🇭 Join+Telegram:@Farah_VPN 🇵🇭-218
+  - 🇱🇻 Join+Telegram:@Farah_VPN 🇱🇻-219
+  - VLESS-104.16.148.244
+  - VLESS-152.69.226.63
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-232
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-233
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-234
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-235
+  - 🇧🇬 Join+Telegram:@Farah_VPN 🇧🇬-236
+  - VLESS-www.gov.se
+  - VLESS-38.145.220.193
+  - TROJAN-104.18.35.86
+  - VLESS-82.148.230.250
+  - VLESS-149.88.106.72
+  - VLESS-104.26.14.111
+  - VLESS-57.129.131.200
+  - VLESS-82.118.16.187
+  - VLESS-45.144.112.55
+  - VLESS-95.174.68.188
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

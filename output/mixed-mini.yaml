@@ -5,9 +5,9 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
+- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
   type: vmess
-  server: 95.173.217.122
+  server: 38.107.226.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,11 +15,99 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: VLESS-144.31.172.12
+- name: VLESS-port.zorfel.ir
   type: vless
-  server: 144.31.172.12
+  server: port.zorfel.ir
+  port: 2028
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: CM3YqlwKhYMy5P_F7ikQjYjm8hdCaBD2uYY8_AV0C20
+    fingerprint: chrome
+  sni: aparat.com
+- name: VLESS-xray2.rocket-x0net.com
+  type: vless
+  server: xray2.rocket-x0net.com
+  port: 37225
+  uuid: 322aed00-af0a-4598-aa7b-eb856dbb80f3
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 49zu90bynSWP6ohnET3OqWVkTwlZx7KoyzTEHj8C7mM
+    fingerprint: chrome
+  sni: weatherunderground.com
+- name: VLESS-94.74.111.192
+  type: vless
+  server: 94.74.111.192
+  port: 443
+  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+    fingerprint: firefox
+  sni: dl.google.com
+- name: VLESS-194.77.69.132
+  type: vless
+  server: 194.77.69.132
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: FvLfKSHg-IuXqNk70I9GcP19Xib0NjEkJjfjdUjw0WI
+    fingerprint: qq
+  sni: calls4.digritallol.com
+- name: VLESS-79.127.141.110
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
+  sni: cloudflare.com
+- name: TROJAN-104.18.43.174
+  type: trojan
+  server: 104.18.43.174
+  port: 443
+  password: xhl549341
+  udp: true
+  tls: true
+  sni: tro.baiyi.cloudns.org#GetXConfig-19
+  skip-cert-verify: false
+- name: VLESS-82.152.192.30
+  type: vless
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
+  sni: cloudflare.com
+- name: VLESS-140.225.209.136
+  type: vless
+  server: 140.225.209.136
   port: 24443
-  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
   udp: true
   tls: true
   network: tcp
@@ -28,234 +116,168 @@ proxies:
     public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
     fingerprint: firefox
   sni: cdn.onecloudstream.com
-- name: VLESS-baseshield.comparecarprices.org
+- name: VLESS-159.112.235.52
   type: vless
-  server: baseshield.comparecarprices.org
-  port: 443
-  uuid: fb29fb77-c176-4c1d-aa0a-3a31895fe9dc
+  server: 159.112.235.52
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   network: ws
-  ws-path: /media/ws/
-  sni: baseshield.comparecarprices.org#GetXConfig-5
-- name: VLESS-144.31.63.56
+  ws-headers:
+    Host: site.check-looks.space
+  sni: site.check-looks.space#GetXConfig-24
+- name: VLESS-ee22.tcpdoor.net
   type: vless
-  server: 144.31.63.56
-  port: 8444
-  uuid: 5e310fae-5cf6-4643-b6a2-953717cd35e8
+  server: ee22.tcpdoor.net
+  port: 443
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
   udp: true
   tls: true
-  network: tcp
+  network: ws
+  ws-path: /ws
+  sni: ee22.tcpdoor.net#GetXConfig-26
+- name: VLESS-64.204.147.70
+  type: vless
+  server: 64.204.147.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-28
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM
-    fingerprint: edge
-  sni: anima.ragnarok-it.ru
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  type: vmess
-  server: 169.197.140.227
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  type: vmess
-  server: 173.208.207.210
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  type: vmess
-  server: 38.114.120.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-95.182.84.178
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+  sni: cloudflare.com
+- name: VLESS-178.208.178.7
   type: vless
-  server: 95.182.84.178
-  port: 8443
-  uuid: bfda861c-6a30-4f42-ba6c-0dc4867b7a78
+  server: 178.208.178.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: tcp#GetXConfig-15
+  network: tcp#GetXConfig-30
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: f5cC50xrKx1-6URw9wI5-d_0wzch55QiBzaLwh0iwyI
-    short-id: ee0acf
-    fingerprint: chrome
-  sni: old.www.cloudflare.com
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  type: vmess
-  server: 162.251.60.11
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+  sni: cloudflare.com
+- name: SS-108.181.121.170-chacha20
+  type: ss
+  server: 108.181.121.170
+  port: 44341
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  type: vmess
-  server: 172.252.128.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  type: vmess
-  server: 202.50.253.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  type: vmess
-  server: 212.60.154.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  type: vmess
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  type: vmess
-  server: 40.160.12.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-game.celvixo.ir
+- name: VLESS-47.77.239.41
   type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 59402ad1-9391-4979-ae65-f70a8f207e0b
+  server: 47.77.239.41
+  port: 443
+  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
   udp: true
   tls: false
-  network: ws#GetXConfig-31
-- name: VLESS-104.17.138.33
-  type: vless
-  server: 104.17.138.33
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  network: ws
-  ws-headers:
-    Host: site.check-looks.space#GetXConfig-33
-  sni: site.check-looks.space
-- name: VLESS-104.17.157.48
-  type: vless
-  server: 104.17.157.48
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  network: ws
-  ws-headers:
-    Host: site.check-looks.space#GetXConfig-35
-  sni: site.check-looks.space
-- name: VLESS-185.179.153.14
-  type: vless
-  server: 185.179.153.14
-  port: 14428
-  uuid: 08b386e5-4a71-43dc-b2e3-76ca18b25b69
-  udp: true
-  tls: true
-  network: tcp#GetXConfig-37
+  network: tcp
+  sni: 47.77.239.41
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Obzq_KwK54PEw6Bb9JcIjkb98mj624YQ3lx-9yxJWDE
-    short-id: '02'
-    fingerprint: chrome
-  sni: google.com
-- name: VLESS-185.86.147.158
+- name: VLESS-187.55.160.179
   type: vless
-  server: 185.86.147.158
+  server: 187.55.160.179
   port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  udp: true
+  tls: false
+  network: grpc
+  grpc-service-name: lqf494l6wg00q71y
+  sni: alder-fen.cdn.cachefleet.com
+- name: VLESS-140.225.209.173
+  type: vless
+  server: 140.225.209.173
+  port: 2083
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
   udp: true
   tls: true
   network: ws
-  ws-path: /ws?x=w-ysyghu
+  ws-path: /vless-ws#Farah_VPN-45
+  sni: speedtestmark.com
+- name: VLESS-144.31.174.7
+  type: vless
+  server: 144.31.174.7
+  port: 2083
+  uuid: 07366ea6-4e9c-4ed9-a897-e0854ad69151
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /vless-ws#Farah_VPN-46
+  sni: onecloudstream.com
+- name: VLESS-13.140.56.100
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /vless#Farah_VPN-57
   ws-headers:
-    Host: volga-snabservice.ru
-  sni: volga-snabservice.ru#GetXConfig-39
+    Host: 13.140.56.100
+- name: VLESS-lay-prairie-corporation-lines.trycloudflare.com
+  type: vless
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /AXiiovrXQp#Farah_VPN-58
+  ws-headers:
+    Host: lay-prairie-corporation-lines.trycloudflare.com
+  sni: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
-  - VLESS-144.31.172.12
-  - VLESS-baseshield.comparecarprices.org
-  - VLESS-144.31.63.56
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  - 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  - VLESS-95.182.84.178
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  - 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  - 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  - VLESS-game.celvixo.ir
-  - VLESS-104.17.138.33
-  - VLESS-104.17.157.48
-  - VLESS-185.179.153.14
-  - VLESS-185.86.147.158
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+  - VLESS-port.zorfel.ir
+  - VLESS-xray2.rocket-x0net.com
+  - VLESS-94.74.111.192
+  - VLESS-194.77.69.132
+  - VLESS-79.127.141.110
+  - TROJAN-104.18.43.174
+  - VLESS-82.152.192.30
+  - VLESS-140.225.209.136
+  - VLESS-159.112.235.52
+  - VLESS-ee22.tcpdoor.net
+  - VLESS-64.204.147.70
+  - VLESS-178.208.178.7
+  - SS-108.181.121.170-chacha20
+  - VLESS-47.77.239.41
+  - VLESS-187.55.160.179
+  - VLESS-140.225.209.173
+  - VLESS-144.31.174.7
+  - VLESS-13.140.56.100
+  - VLESS-lay-prairie-corporation-lines.trycloudflare.com
 - name: Auto
   type: url-test
   proxies:
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17599-1'
-  - VLESS-144.31.172.12
-  - VLESS-baseshield.comparecarprices.org
-  - VLESS-144.31.63.56
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17603-9'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17604-11'
-  - 'انگلستان 🇬🇧 | @GetXConfig | #17605-13'
-  - VLESS-95.182.84.178
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17608-19'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17609-21'
-  - 'ایتالیا 🇮🇹 | @GetXConfig | #17610-23'
-  - 'ترکمنستان 🇹🇲 | @GetXConfig | #17611-25'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17612-27'
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17613-29'
-  - VLESS-game.celvixo.ir
-  - VLESS-104.17.138.33
-  - VLESS-104.17.157.48
-  - VLESS-185.179.153.14
-  - VLESS-185.86.147.158
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+  - VLESS-port.zorfel.ir
+  - VLESS-xray2.rocket-x0net.com
+  - VLESS-94.74.111.192
+  - VLESS-194.77.69.132
+  - VLESS-79.127.141.110
+  - TROJAN-104.18.43.174
+  - VLESS-82.152.192.30
+  - VLESS-140.225.209.136
+  - VLESS-159.112.235.52
+  - VLESS-ee22.tcpdoor.net
+  - VLESS-64.204.147.70
+  - VLESS-178.208.178.7
+  - SS-108.181.121.170-chacha20
+  - VLESS-47.77.239.41
+  - VLESS-187.55.160.179
+  - VLESS-140.225.209.173
+  - VLESS-144.31.174.7
+  - VLESS-13.140.56.100
+  - VLESS-lay-prairie-corporation-lines.trycloudflare.com
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

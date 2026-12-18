@@ -14,10 +14,20 @@ proxies:
   tls: true
   sni: hk.catxstar.com#Farah_VPN-1
   skip-cert-verify: true
+- name: TROJAN-www.wto.org
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  tls: true
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - TROJAN-sclass-c2.catcat321.com
+  - TROJAN-www.wto.org
 rules:
 - MATCH,PROXY

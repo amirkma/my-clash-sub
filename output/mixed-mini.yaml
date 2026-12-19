@@ -5,11 +5,33 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: VLESS-v2kingshop.cfd
+  type: vless
+  server: v2kingshop.cfd
+  port: 443
+  uuid: 0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78
+  udp: true
+  tls: true
+  network: xhttp
+  sni: v2kingshop.cfd
+- name: VLESS-95.155.131.133
+  type: vless
+  server: 95.155.131.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-3
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: chrome
+  sni: cloudflare.com
 - name: VLESS-cdt4w9oluf.shopspeedy.ir
   type: vless
   server: cdt4w9oluf.shopspeedy.ir
   port: 6500
-  uuid: 15ede6aa-6672-4925-8b21-e598792fc4e0
+  uuid: d9dee0da-ca10-4e1e-b5f8-fb35ba440d2d
   udp: true
   tls: true
   network: ws
@@ -17,9 +39,9 @@ proxies:
   ws-headers:
     Host: tr.pasarguardspeed.ir
   sni: tr.pasarguardspeed.ir
-- name: VLESS-87.83.1.25
+- name: VLESS-147.90.31.16
   type: vless
-  server: 87.83.1.25
+  server: 147.90.31.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -27,37 +49,14 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GetXConfig-7
+    fingerprint: firefox
   sni: cloudflare.com
-- name: 'بلژیک 🇧🇪 | @GetXConfig | #18086-13'
-  type: vmess
-  server: 82.152.192.191
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-82.153.62.170
+- name: VLESS-rd55ce7ccc.lezzavista.ir
   type: vless
-  server: 82.153.62.170
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    fingerprint: chrome
-  sni: cloudflare.com
-- name: VLESS-eaiz1gp3p9.tehranshoop.ir
-  type: vless
-  server: eaiz1gp3p9.tehranshoop.ir
-  port: 4530
-  uuid: 15ede6aa-6672-4925-8b21-e598792fc4e0
+  server: rd55ce7ccc.lezzavista.ir
+  port: 220
+  uuid: d9dee0da-ca10-4e1e-b5f8-fb35ba440d2d
   udp: true
   tls: true
   network: ws
@@ -65,89 +64,95 @@ proxies:
   ws-headers:
     Host: Tunde.pasarguardspeed.ir
   sni: Tunde.pasarguardspeed.ir
-- name: VLESS-76.9.109.25
-  type: vless
-  server: 76.9.109.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 'آلمان 🇩🇪 | @GetXConfig | #18148-11'
+  type: vmess
+  server: 64.204.147.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
-  network: tcp#GetXConfig-19
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    fingerprint: firefox
-  sni: cloudflare.com
-- name: VLESS-zq4vps91cy.falqiro.ir
+  network: tcp
+- name: 'هلند 🇳🇱 | @GetXConfig | #18150-15'
+  type: vmess
+  server: 147.90.31.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-nppowyde2d.panmiva.ir
   type: vless
-  server: zq4vps91cy.falqiro.ir
-  port: 4593
-  uuid: 15ede6aa-6672-4925-8b21-e598792fc4e0
+  server: nppowyde2d.panmiva.ir
+  port: 4560
+  uuid: d9dee0da-ca10-4e1e-b5f8-fb35ba440d2d
   udp: true
   tls: true
   network: ws
   ws-path: /
   ws-headers:
-    Host: Tunde5.pasarguardspeed.ir
-  sni: Tunde5.pasarguardspeed.ir
-- name: VLESS-fin.aghanami.ir
+    Host: it.pasarguardspeed.ir
+  sni: it.pasarguardspeed.ir
+- name: VLESS-r2zxfyys36.denfumi.ir
   type: vless
-  server: fin.aghanami.ir
-  port: 12351
-  uuid: f621895a-4944-4511-ac38-056842a706fc
+  server: r2zxfyys36.denfumi.ir
+  port: 6550
+  uuid: d9dee0da-ca10-4e1e-b5f8-fb35ba440d2d
   udp: true
   tls: true
-  network: xhttp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: no5OXXraenpTo6GxibdtA4fOFTMOmt4d6Dn2HPfUiAQ
-    fingerprint: chrome
-  sni: play.google.com
-- name: VLESS-fr.aghanami.ir
+  network: ws
+  ws-path: /
+  ws-headers:
+    Host: Tunnl.pasarguardspeed.ir
+  sni: Tunnl.pasarguardspeed.ir
+- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18153-21'
+  type: vmess
+  server: 68.67.199.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-momi.clinickazadi.ir
   type: vless
-  server: fr.aghanami.ir
+  server: momi.clinickazadi.ir
   port: 443
-  uuid: f621895a-4944-4511-ac38-056842a706fc
+  uuid: f3459acc-b7ff-a62c-f10b-0f7922a80ab6
   udp: true
   tls: true
   network: ws
-  ws-path: /live/stream
+  ws-path: /
   ws-headers:
-    Host: tl.ketabkhan24.ir
-  sni: tl.ketabkhan24.ir#GetXConfig-25
-- name: VLESS-KO.XORFUNO.IR
-  type: vless
-  server: KO.XORFUNO.IR
-  port: 2096
-  uuid: 66775ae6-0d54-4b56-a5d8-0de3fc789c80
+    Host: momi.clinickazadi.ir
+  sni: momi.clinickazadi.ir#GetXConfig-23
+- name: 'نامشخص 🏳️ | @GetXConfig | #18155-25'
+  type: vmess
+  server: nnfr.sublinkplas.ir
+  port: 37703
+  uuid: ac75919a-1334-4f80-9c80-52d4ec57c252
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
-  network: xhttp
-  sni: irsil5.wannexo.ir#GetXConfig-27
-- name: VLESS-tk1.ketabkhan24.ir
-  type: vless
-  server: tk1.ketabkhan24.ir
-  port: 8443
-  uuid: f621895a-4944-4511-ac38-056842a706fc
+  tls: false
+  network: tcp
+- name: 'اسپانیا 🇪🇸 | @GetXConfig | #18157-28'
+  type: vmess
+  server: 93.177.115.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   network: tcp
-  sni: tl.ketabkhan24.ir#GetXConfig-29
-- name: VLESS-o9rsajhx.zibayeman.com
-  type: vless
-  server: o9rsajhx.zibayeman.com
-  port: 8443
-  uuid: 970a65a8-11e8-41f8-a532-97c121b20484
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /#GetXConfig-31
-  ws-headers:
-    Host: o9rsajhx.zibayeman.com
-  sni: o9rsajhx.zibayeman.com
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-33
+- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18158-30'
   type: vmess
-  server: 82.153.62.62
+  server: 173.232.182.179
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -155,56 +160,9 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
+- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18159-32'
   type: vmess
-  server: 193.151.161.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: SS-141.98.101.179-aes-128-
-  type: ss
-  server: 141.98.101.179
-  port: 44337
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-46
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-47
-  type: vmess
-  server: 64.50.179.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-48
-  type: vmess
-  server: 151.247.88.44
+  server: 45.43.206.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -212,63 +170,89 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-49
+- name: 'نامشخص 🏳️ | @GetXConfig | #18160-34'
   type: vmess
-  server: 202.50.253.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: ttnl2.sublinkplas.ir
+  port: 37703
+  uuid: ac75919a-1334-4f80-9c80-52d4ec57c252
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
+  network: tcp
+- name: 'نامشخص 🏳️ | @GetXConfig | #18161-36'
+  type: vmess
+  server: ttsp.sublinkplas.ir
+  port: 37703
+  uuid: ac75919a-1334-4f80-9c80-52d4ec57c252
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: 'نامشخص 🏳️ | @GetXConfig | #18162-38'
+  type: vmess
+  server: ttnl.sublinkplas.ir
+  port: 37703
+  uuid: ac75919a-1334-4f80-9c80-52d4ec57c252
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-57.129.131.200
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
   network: tcp
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
+  - VLESS-v2kingshop.cfd
+  - VLESS-95.155.131.133
   - VLESS-cdt4w9oluf.shopspeedy.ir
-  - VLESS-87.83.1.25
-  - 'بلژیک 🇧🇪 | @GetXConfig | #18086-13'
-  - VLESS-82.153.62.170
-  - VLESS-eaiz1gp3p9.tehranshoop.ir
-  - VLESS-76.9.109.25
-  - VLESS-zq4vps91cy.falqiro.ir
-  - VLESS-fin.aghanami.ir
-  - VLESS-fr.aghanami.ir
-  - VLESS-KO.XORFUNO.IR
-  - VLESS-tk1.ketabkhan24.ir
-  - VLESS-o9rsajhx.zibayeman.com
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-33
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
-  - SS-141.98.101.179-aes-128-
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-46
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-47
-  - 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-48
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-49
+  - VLESS-147.90.31.16
+  - VLESS-rd55ce7ccc.lezzavista.ir
+  - 'آلمان 🇩🇪 | @GetXConfig | #18148-11'
+  - 'هلند 🇳🇱 | @GetXConfig | #18150-15'
+  - VLESS-nppowyde2d.panmiva.ir
+  - VLESS-r2zxfyys36.denfumi.ir
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18153-21'
+  - VLESS-momi.clinickazadi.ir
+  - 'نامشخص 🏳️ | @GetXConfig | #18155-25'
+  - 'اسپانیا 🇪🇸 | @GetXConfig | #18157-28'
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18158-30'
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18159-32'
+  - 'نامشخص 🏳️ | @GetXConfig | #18160-34'
+  - 'نامشخص 🏳️ | @GetXConfig | #18161-36'
+  - 'نامشخص 🏳️ | @GetXConfig | #18162-38'
+  - VLESS-57.129.131.200
 - name: Auto
   type: url-test
   proxies:
+  - VLESS-v2kingshop.cfd
+  - VLESS-95.155.131.133
   - VLESS-cdt4w9oluf.shopspeedy.ir
-  - VLESS-87.83.1.25
-  - 'بلژیک 🇧🇪 | @GetXConfig | #18086-13'
-  - VLESS-82.153.62.170
-  - VLESS-eaiz1gp3p9.tehranshoop.ir
-  - VLESS-76.9.109.25
-  - VLESS-zq4vps91cy.falqiro.ir
-  - VLESS-fin.aghanami.ir
-  - VLESS-fr.aghanami.ir
-  - VLESS-KO.XORFUNO.IR
-  - VLESS-tk1.ketabkhan24.ir
-  - VLESS-o9rsajhx.zibayeman.com
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-33
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
-  - SS-141.98.101.179-aes-128-
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-46
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-47
-  - 🇸🇪 Join+Telegram:@Farah_VPN 🇸🇪-48
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-49
+  - VLESS-147.90.31.16
+  - VLESS-rd55ce7ccc.lezzavista.ir
+  - 'آلمان 🇩🇪 | @GetXConfig | #18148-11'
+  - 'هلند 🇳🇱 | @GetXConfig | #18150-15'
+  - VLESS-nppowyde2d.panmiva.ir
+  - VLESS-r2zxfyys36.denfumi.ir
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18153-21'
+  - VLESS-momi.clinickazadi.ir
+  - 'نامشخص 🏳️ | @GetXConfig | #18155-25'
+  - 'اسپانیا 🇪🇸 | @GetXConfig | #18157-28'
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18158-30'
+  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #18159-32'
+  - 'نامشخص 🏳️ | @GetXConfig | #18160-34'
+  - 'نامشخص 🏳️ | @GetXConfig | #18161-36'
+  - 'نامشخص 🏳️ | @GetXConfig | #18162-38'
+  - VLESS-57.129.131.200
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

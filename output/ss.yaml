@@ -5,41 +5,59 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-141.98.101.179-aes-128-
+- name: SS-DEPORT.zqpm.ir-aes-256-
   type: ss
-  server: 141.98.101.179
-  port: 44335
+  server: DEPORT.zqpm.ir
+  port: 10801
+  cipher: aes-256-gcm
+  password: ccr6O0aOjBYYRxOK4oCRSpmVkxpCPSrl
+  udp: true
+- name: SS-141.98.101.181-aes-128-
+  type: ss
+  server: 141.98.101.181
+  port: 44333
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: SS-141.98.101.182-aes-128-
+- name: SS-51.222.12.127-aes-256-
   type: ss
-  server: 141.98.101.182
-  port: 44346
+  server: 51.222.12.127
+  port: 44550
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: SS-108.181.122.170-chacha20
+  type: ss
+  server: 108.181.122.170
+  port: 44352
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+- name: SS-141.98.101.178-aes-128-
+  type: ss
+  server: 141.98.101.178
+  port: 44372
   cipher: aes-128-gcm
   password: shadowsocks
-  udp: true
-- name: SS-66.163.117.245-chacha20
-  type: ss
-  server: 66.163.117.245
-  port: 44357
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: SS-102.37.156.224-chacha20
-  type: ss
-  server: 102.37.156.224
-  port: 44397
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-141.98.101.179-aes-128-
-  - SS-141.98.101.182-aes-128-
-  - SS-66.163.117.245-chacha20
-  - SS-102.37.156.224-chacha20
+  - SS-DEPORT.zqpm.ir-aes-256-
+  - SS-141.98.101.181-aes-128-
+  - SS-51.222.12.127-aes-256-
+  - SS-108.181.122.170-chacha20
+  - SS-141.98.101.178-aes-128-
+- name: Auto
+  type: url-test
+  proxies:
+  - SS-DEPORT.zqpm.ir-aes-256-
+  - SS-141.98.101.181-aes-128-
+  - SS-51.222.12.127-aes-256-
+  - SS-108.181.122.170-chacha20
+  - SS-141.98.101.178-aes-128-
+  url: http://www.gstatic.com/generate_204
+  interval: 300
 rules:
 - MATCH,PROXY

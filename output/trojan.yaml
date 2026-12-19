@@ -14,6 +14,23 @@ proxies:
   tls: true
   sni: hk.catxstar.com
   skip-cert-verify: true
+- name: TROJAN-47.250.84.25
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: TROJAN-159.69.25.32
+  type: trojan
+  server: 159.69.25.32
+  port: 2053
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  udp: true
+  tls: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
 - name: TROJAN-31.76.102.62
   type: trojan
   server: 31.76.102.62
@@ -28,6 +45,8 @@ proxy-groups:
   type: select
   proxies:
   - TROJAN-sclass-c2.catcat321.com
+  - TROJAN-47.250.84.25
+  - TROJAN-159.69.25.32
   - TROJAN-31.76.102.62
 rules:
 - MATCH,PROXY

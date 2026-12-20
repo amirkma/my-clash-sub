@@ -5,25 +5,25 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-102.37.156.224-chacha20
+- name: SS-octpus.qavmuk.ir-chacha20
   type: ss
-  server: 102.37.156.224
-  port: 44378
+  server: octpus.qavmuk.ir
+  port: 20959
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  password: LkFB-WS-ZaPAyDMglBseUrdSo4exDUZB
   udp: true
-- name: SS-82.38.31.162-chacha20
+- name: SS-198.98.53.130-chacha20
   type: ss
-  server: 82.38.31.162
-  port: 44388
+  server: 198.98.53.130
+  port: 44383
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: eDfN7SODQceIOmIAbtJJtK
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-102.37.156.224-chacha20
-  - SS-82.38.31.162-chacha20
+  - SS-octpus.qavmuk.ir-chacha20
+  - SS-198.98.53.130-chacha20
 rules:
 - MATCH,PROXY

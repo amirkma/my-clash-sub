@@ -5,29 +5,19 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: TROJAN-sclass-c2.catcat321.com
+- name: TROJAN-ssl-ger.zorfel.ir
   type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  server: ssl-ger.zorfel.ir
+  port: 8443
+  password: F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J
   udp: true
   tls: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: TROJAN-31.76.102.62
-  type: trojan
-  server: 31.76.102.62
-  port: 443
-  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
-  udp: true
-  tls: true
-  sni: static.anmbl.com
+  sni: play.google.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - TROJAN-sclass-c2.catcat321.com
-  - TROJAN-31.76.102.62
+  - TROJAN-ssl-ger.zorfel.ir
 rules:
 - MATCH,PROXY

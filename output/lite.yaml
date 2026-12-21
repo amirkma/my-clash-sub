@@ -5,62 +5,67 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-grm.thugiping.com-aes-256-
-  type: ss
-  server: grm.thugiping.com
-  port: 4431
-  cipher: aes-256-gcm
-  password: db266163-bcd8-4d17-bd11-89dc2d47fe71
-  udp: true
-- name: 'نامشخص 🏳️ | @GetXConfig | #18435-2'
-  type: vmess
-  server: gote.thugiping.com
-  port: 443
-  uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: 'نامشخص 🏳️ | @GetXConfig | #18436-4'
-  type: vmess
-  server: thugicd.thugiping.com
-  port: 80
-  uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: VLESS-92.113.194.16
+- name: VLESS-188.114.97.6
   type: vless
-  server: 92.113.194.16
+  server: 188.114.97.6
+  port: 443
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=#GetXConfig-1
+  ws-headers:
+    Host: courses.mftplus.qzz.io
+  sni: courses.mftplus.qzz.io
+- name: VLESS-172.67.167.179
+  type: vless
+  server: 172.67.167.179
+  port: 443
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /xiron#GetXConfig-3
+  sni: xstack.mahanfixe.workers.dev
+- name: VLESS-104.17.3.81
+  type: vless
+  server: 104.17.3.81
+  port: 443
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /138.2.74.219-28616#GetXConfig-5
+  ws-headers:
+    Host: nautica-cff.kloningstrife002.workers.dev
+  sni: nautica-cff.kloningstrife002.workers.dev
+- name: 'آلمان 🇩🇪 | @GetXConfig | #18458-7'
+  type: vmess
+  server: 64.204.147.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: VLESS-173.232.182.124
+  type: vless
+  server: 173.232.182.124
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: tcp#GetXConfig-6
+  network: tcp#GetXConfig-9
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    fingerprint: random
   sni: cloudflare.com
-- name: VLESS-pnl.tiop.site
-  type: vless
-  server: pnl.tiop.site
-  port: 8080
-  uuid: 7d136cb1-7132-422b-9e2b-22891d0159e3
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk
-    fingerprint: chrome
-  sni: beta.www.cloudflare.com
-- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-11
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-11
   type: vmess
-  server: 82.47.148.33
-  port: 11371
+  server: 176.126.194.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -69,17 +74,7 @@ proxies:
   network: tcp
 - name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
   type: vmess
-  server: 82.153.62.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
-  type: vmess
-  server: 173.232.182.6
+  server: 151.242.31.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,17 +82,25 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: VLESS-172.67.68.157
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-13
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
-  network: ws
-  ws-path: /#Farah_VPN-14
-  ws-headers:
-    Host: free.nadun.store
+  tls: true
+  network: tcp
+- name: TROJAN-www.wto.org
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  tls: true
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
 - name: VLESS-82.153.62.188
   type: vless
   server: 82.153.62.188
@@ -231,15 +234,15 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-grm.thugiping.com-aes-256-
-  - 'نامشخص 🏳️ | @GetXConfig | #18435-2'
-  - 'نامشخص 🏳️ | @GetXConfig | #18436-4'
-  - VLESS-92.113.194.16
-  - VLESS-pnl.tiop.site
-  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-11
+  - VLESS-188.114.97.6
+  - VLESS-172.67.167.179
+  - VLESS-104.17.3.81
+  - 'آلمان 🇩🇪 | @GetXConfig | #18458-7'
+  - VLESS-173.232.182.124
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-11
   - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
-  - VLESS-172.67.68.157
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-13
+  - TROJAN-www.wto.org
   - VLESS-82.153.62.188
   - VLESS-82.152.192.232
   - 🇩🇪DE_11_@proxy_kafee-31
@@ -254,15 +257,15 @@ proxy-groups:
 - name: Auto
   type: url-test
   proxies:
-  - SS-grm.thugiping.com-aes-256-
-  - 'نامشخص 🏳️ | @GetXConfig | #18435-2'
-  - 'نامشخص 🏳️ | @GetXConfig | #18436-4'
-  - VLESS-92.113.194.16
-  - VLESS-pnl.tiop.site
-  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-11
+  - VLESS-188.114.97.6
+  - VLESS-172.67.167.179
+  - VLESS-104.17.3.81
+  - 'آلمان 🇩🇪 | @GetXConfig | #18458-7'
+  - VLESS-173.232.182.124
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-11
   - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
-  - VLESS-172.67.68.157
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-13
+  - TROJAN-www.wto.org
   - VLESS-82.153.62.188
   - VLESS-82.152.192.232
   - 🇩🇪DE_11_@proxy_kafee-31

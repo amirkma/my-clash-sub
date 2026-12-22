@@ -5,25 +5,17 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-muivpn1.iyooz.ir-chacha20
+- name: SS-108.181.122.170-chacha20
   type: ss
-  server: muivpn1.iyooz.ir
-  port: 10804
+  server: 108.181.122.170
+  port: 44381
   cipher: chacha20-ietf-poly1305
-  password: wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU
-  udp: true
-- name: SS-108.181.121.170-chacha20
-  type: ss
-  server: 108.181.121.170
-  port: 44352
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  password: CJmTCCx7Ltud
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-muivpn1.iyooz.ir-chacha20
-  - SS-108.181.121.170-chacha20
+  - SS-108.181.122.170-chacha20
 rules:
 - MATCH,PROXY

@@ -5,17 +5,25 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-40.123.249.37-chacha20
+- name: SS-108.181.122.170-chacha20
   type: ss
-  server: 40.123.249.37
-  port: 4434
+  server: 108.181.122.170
+  port: 44325
   cipher: chacha20-ietf-poly1305
-  password: PahfrX9tew2RhZ9I
+  password: CJmTCCx7Ltud
+  udp: true
+- name: SS-66.163.117.245-chacha20
+  type: ss
+  server: 66.163.117.245
+  port: 44398
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-40.123.249.37-chacha20
+  - SS-108.181.122.170-chacha20
+  - SS-66.163.117.245-chacha20
 rules:
 - MATCH,PROXY

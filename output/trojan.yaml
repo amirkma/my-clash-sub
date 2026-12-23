@@ -5,29 +5,29 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: TROJAN-sclass-c2.catcat321.com
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  sni: hk.catxstar.com#Farah_VPN-1
+  skip-cert-verify: true
 - name: TROJAN-152.175.12.244
   type: trojan
   server: 152.175.12.244
   port: 55619
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
   udp: true
   tls: true
-  sni: www.biliimg.com#Farah_VPN-1
-  skip-cert-verify: true
-- name: TROJAN-www.wto.org
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  udp: true
-  tls: true
-  sni: jiangjc.pages.dev
+  sni: www.biliimg.com#Farah_VPN-2
   skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
+  - TROJAN-sclass-c2.catcat321.com
   - TROJAN-152.175.12.244
-  - TROJAN-www.wto.org
 rules:
 - MATCH,PROXY

@@ -5,81 +5,6 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: VLESS-dl.code-academy.ir
-  type: vless
-  server: dl.code-academy.ir
-  port: 443
-  uuid: d2e1a891-a9ee-48da-92ed-4b0155e2561a
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /?ed=2048
-  ws-headers:
-    Host: dl.code-academy.ir
-  sni: dl.code-academy.ir#GetXConfig-1
-- name: VLESS-gn.zweshop.ir
-  type: vless
-  server: gn.zweshop.ir
-  port: 8443
-  uuid: c77f380d-11f9-4459-bd85-b33da2bbfb56
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A
-    fingerprint: edge
-  sni: static.yandex.net
-- name: VLESS-nl.zweshop.ir
-  type: vless
-  server: nl.zweshop.ir
-  port: 443
-  uuid: c77f380d-11f9-4459-bd85-b33da2bbfb56
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A
-    fingerprint: chrome
-  sni: play.google.com
-- name: 'نامشخص 🏳️ | @GetXConfig | #18789-10'
-  type: vmess
-  server: thugicd.thugiping.com
-  port: 80
-  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: 'نامشخص 🏳️ | @GetXConfig | #18790-12'
-  type: vmess
-  server: gote.thugiping.com
-  port: 5589
-  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: 'نامشخص 🏳️ | @GetXConfig | #18791-14'
-  type: vmess
-  server: girm.thugiping.com
-  port: 4489
-  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: SS-grm.thugiping.com-aes-256-
-  type: ss
-  server: grm.thugiping.com
-  port: 44316
-  cipher: aes-256-gcm
-  password: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  udp: true
 - name: TROJAN-trj.thugiping.com
   type: trojan
   server: trj.thugiping.com
@@ -87,7 +12,7 @@ proxies:
   password: e0e09a65-9868-43de-9265-0af95e8b4dd8
   udp: true
   tls: true
-  sni: grmtrj.thugiping.com#GetXConfig-17
+  sni: grmtrj.thugiping.com#GetXConfig-1
   skip-cert-verify: false
 - name: VLESS-dl.1.uploadeliasiran02.ir
   type: vless
@@ -139,7 +64,7 @@ proxies:
   ws-path: /v2ray-my-custom-path-999
   ws-headers:
     Host: dsu74qvl1a52h.cloudfront.net
-  sni: dsu74qvl1a52h.cloudfront.net#GetXConfig-24
+  sni: dsu74qvl1a52h.cloudfront.net#GetXConfig-8
 - name: VLESS-fl2.azadgeh.site
   type: vless
   server: fl2.azadgeh.site
@@ -148,11 +73,11 @@ proxies:
   udp: true
   tls: true
   network: ws
-  ws-path: /azad#GetXConfig-27
+  ws-path: /azad#GetXConfig-11
   ws-headers:
     Host: fl2-azad-goodddd.azadtoazad.site
   sni: fl2-azad-goodddd.azadtoazad.site
-- name: 'نامشخص 🏳️ | @GetXConfig | #18800-29'
+- name: 'نامشخص 🏳️ | @GetXConfig | #18800-13'
   type: vmess
   server: dashboard.bigshop.top
   port: 5385
@@ -162,35 +87,91 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: VLESS-104.26.13.31
+- name: VLESS-web.ekaterinburg.monster
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  tls: false
-  network: ws
-  ws-path: /#Farah_VPN-33
-  ws-headers:
-    Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-  sni: ip.sb
-- name: VLESS-15.204.97.219
-  type: vless
-  server: 15.204.97.219
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: web.ekaterinburg.monster
+  port: 443
+  uuid: cb89fb81-3038-407d-b0f1-8ec3840dc489
   udp: true
   tls: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
+    public-key: 13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ
+    fingerprint: firefox
+  sni: web.ekaterinburg.monster
+- name: VLESS-195.133.80.217
+  type: vless
+  server: 195.133.80.217
+  port: 9443
+  uuid: 4fa99947-1d0a-4b57-a299-3295f9b4143f
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8
+    fingerprint: firefox
+  sni: pl1.alif-proxy.ru
+- name: VLESS-179.236.128.83
+  type: vless
+  server: 179.236.128.83
+  port: 443
+  uuid: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU
     fingerprint: chrome
-  sni: fuck.rkn
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
+  sni: cli3211.ch2-dlw31.wcloud.su
+- name: VLESS-2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org
+  type: vless
+  server: 2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org
+  port: 8080
+  uuid: f22caf15-29f0-48d6-8e2e-f46bec47f682
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA
+    fingerprint: edge
+  sni: telewebion.ir
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-31
   type: vmess
-  server: 176.116.35.17
+  server: 176.116.34.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-32
+  type: vmess
+  server: 185.230.230.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-33
+  type: vmess
+  server: 76.9.109.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
+  type: vmess
+  server: 76.9.109.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -198,82 +179,108 @@ proxies:
   udp: true
   tls: true
   network: tcp
-- name: VLESS-app.streamru19.net
+- name: VLESS-38.145.220.193
   type: vless
-  server: app.streamru19.net
+  server: 38.145.220.193
   port: 443
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    fingerprint: firefox
+  sni: www.cloudflare.com
+- name: VLESS-104.21.84.217
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws#Farah_VPN-36
+  ws-headers:
+    Host: ws.holograms.media
+  sni: ws.holograms.media
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-47
+  type: vmess
+  server: 185.122.130.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-48
+  type: vmess
+  server: 151.242.31.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-49
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   network: tcp
-  sni: app.streamru19.net
-  flow: xtls-rprx-vision
-- name: VLESS-189.74.118.19
-  type: vless
-  server: 189.74.118.19
-  port: 443
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  udp: true
-  tls: false
-  network: grpc
-  grpc-service-name: r7Kp4mN9tQ2v
-  sni: api.visteno.site
-- name: TROJAN-152.175.12.244
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  udp: true
-  tls: true
-  sni: www.biliimg.com#Farah_VPN-48
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VLESS-dl.code-academy.ir
-  - VLESS-gn.zweshop.ir
-  - VLESS-nl.zweshop.ir
-  - 'نامشخص 🏳️ | @GetXConfig | #18789-10'
-  - 'نامشخص 🏳️ | @GetXConfig | #18790-12'
-  - 'نامشخص 🏳️ | @GetXConfig | #18791-14'
-  - SS-grm.thugiping.com-aes-256-
   - TROJAN-trj.thugiping.com
   - VLESS-dl.1.uploadeliasiran02.ir
   - VLESS-2cdc04635bd73d472cdc04635bd73d472cdc04635bd73d47.poeq.ir
   - VLESS-3.149.236.103
   - VLESS-inch.crossnet.ir
   - VLESS-fl2.azadgeh.site
-  - 'نامشخص 🏳️ | @GetXConfig | #18800-29'
-  - VLESS-104.26.13.31
-  - VLESS-15.204.97.219
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
-  - VLESS-app.streamru19.net
-  - VLESS-189.74.118.19
-  - TROJAN-152.175.12.244
+  - 'نامشخص 🏳️ | @GetXConfig | #18800-13'
+  - VLESS-web.ekaterinburg.monster
+  - VLESS-195.133.80.217
+  - VLESS-179.236.128.83
+  - VLESS-2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-31
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-32
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-33
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
+  - VLESS-38.145.220.193
+  - VLESS-104.21.84.217
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-47
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-48
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-49
 - name: Auto
   type: url-test
   proxies:
-  - VLESS-dl.code-academy.ir
-  - VLESS-gn.zweshop.ir
-  - VLESS-nl.zweshop.ir
-  - 'نامشخص 🏳️ | @GetXConfig | #18789-10'
-  - 'نامشخص 🏳️ | @GetXConfig | #18790-12'
-  - 'نامشخص 🏳️ | @GetXConfig | #18791-14'
-  - SS-grm.thugiping.com-aes-256-
   - TROJAN-trj.thugiping.com
   - VLESS-dl.1.uploadeliasiran02.ir
   - VLESS-2cdc04635bd73d472cdc04635bd73d472cdc04635bd73d47.poeq.ir
   - VLESS-3.149.236.103
   - VLESS-inch.crossnet.ir
   - VLESS-fl2.azadgeh.site
-  - 'نامشخص 🏳️ | @GetXConfig | #18800-29'
-  - VLESS-104.26.13.31
-  - VLESS-15.204.97.219
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-45
-  - VLESS-app.streamru19.net
-  - VLESS-189.74.118.19
-  - TROJAN-152.175.12.244
+  - 'نامشخص 🏳️ | @GetXConfig | #18800-13'
+  - VLESS-web.ekaterinburg.monster
+  - VLESS-195.133.80.217
+  - VLESS-179.236.128.83
+  - VLESS-2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-31
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-32
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-33
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-34
+  - VLESS-38.145.220.193
+  - VLESS-104.21.84.217
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-47
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-48
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-49
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

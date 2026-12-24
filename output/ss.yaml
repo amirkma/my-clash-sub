@@ -5,33 +5,33 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-grm.thugiping.com-aes-256-
+- name: SS-65.109.214.14-chacha20
   type: ss
-  server: grm.thugiping.com
-  port: 44310
-  cipher: aes-256-gcm
-  password: e0e09a65-9868-43de-9265-0af95e8b4dd8
-  udp: true
-- name: SS-82.38.31.162-chacha20
-  type: ss
-  server: 82.38.31.162
-  port: 44341
+  server: 65.109.214.14
+  port: 30369
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
   udp: true
-- name: SS-108.181.121.170-chacha20
+- name: SS-66.163.117.245-chacha20
   type: ss
-  server: 108.181.121.170
-  port: 44369
+  server: 66.163.117.245
+  port: 44380
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: SS-102.37.156.224-chacha20
+  type: ss
+  server: 102.37.156.224
+  port: 44387
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-grm.thugiping.com-aes-256-
-  - SS-82.38.31.162-chacha20
-  - SS-108.181.121.170-chacha20
+  - SS-65.109.214.14-chacha20
+  - SS-66.163.117.245-chacha20
+  - SS-102.37.156.224-chacha20
 rules:
 - MATCH,PROXY

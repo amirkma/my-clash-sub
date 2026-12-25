@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: TROJAN-sclass-c2.catcat321.com
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  sni: hk.catxstar.com#Farah_VPN-1
-  skip-cert-verify: false
-- name: TROJAN-152.175.12.244
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  udp: true
-  tls: true
-  sni: www.biliimg.com#Farah_VPN-2
-  skip-cert-verify: true
 - name: TROJAN-www.wto.org
   type: trojan
   server: www.wto.org
@@ -32,6 +14,23 @@ proxies:
   tls: true
   sni: jiangjc.pages.dev
   skip-cert-verify: true
+- name: TROJAN-47.250.84.25
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: TROJAN-159.69.25.32
+  type: trojan
+  server: 159.69.25.32
+  port: 2053
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  udp: true
+  tls: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
 - name: TROJAN-[2a06
   type: trojan
   server: '[2a06'
@@ -39,7 +38,7 @@ proxies:
   password: SvCfTrojanbcdd0a945ddc
   udp: true
   tls: true
-  sni: proxy.csctvawtfagent.com#meliproxyy-8
+  sni: proxy.csctvawtfagent.com#meliproxyy-4
   skip-cert-verify: false
 - name: TROJAN-[2606
   type: trojan
@@ -48,7 +47,7 @@ proxies:
   password: SvCfTrojanbcdd0a945ddc
   udp: true
   tls: true
-  sni: proxy.csctvawtfagent.com#meliproxyy-9
+  sni: proxy.csctvawtfagent.com#meliproxyy-5
   skip-cert-verify: false
 - name: TROJAN-185.14.47.138
   type: trojan
@@ -57,7 +56,7 @@ proxies:
   password: UX82473651
   udp: true
   tls: true
-  sni: peaceful-lamprey.otter826.click#meliproxyy-10
+  sni: peaceful-lamprey.otter826.click#meliproxyy-6
   skip-cert-verify: false
 - name: TROJAN-31.76.102.62
   type: trojan
@@ -72,9 +71,9 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - TROJAN-sclass-c2.catcat321.com
-  - TROJAN-152.175.12.244
   - TROJAN-www.wto.org
+  - TROJAN-47.250.84.25
+  - TROJAN-159.69.25.32
   - TROJAN-[2a06
   - TROJAN-[2606
   - TROJAN-185.14.47.138
@@ -82,9 +81,9 @@ proxy-groups:
 - name: Auto
   type: url-test
   proxies:
-  - TROJAN-sclass-c2.catcat321.com
-  - TROJAN-152.175.12.244
   - TROJAN-www.wto.org
+  - TROJAN-47.250.84.25
+  - TROJAN-159.69.25.32
   - TROJAN-[2a06
   - TROJAN-[2606
   - TROJAN-185.14.47.138

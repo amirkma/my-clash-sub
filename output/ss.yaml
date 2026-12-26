@@ -8,14 +8,22 @@ proxies:
 - name: SS-108.181.122.170-chacha20
   type: ss
   server: 108.181.122.170
-  port: 44342
+  port: 44338
   cipher: chacha20-ietf-poly1305
   password: CJmTCCx7Ltud
+  udp: true
+- name: SS-141.98.101.181-aes-128-
+  type: ss
+  server: 141.98.101.181
+  port: 44357
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - SS-108.181.122.170-chacha20
+  - SS-141.98.101.181-aes-128-
 rules:
 - MATCH,PROXY

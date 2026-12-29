@@ -5,127 +5,198 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: VLESS-fdn8.gmax12.ir
+- name: VLESS-game.celvixo.ir
   type: vless
-  server: fdn8.gmax12.ir
-  port: 8080
-  uuid: a7eb93fe-4515-4e37-b30a-d78fa5265ecb
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision#GetXConfig-3
-  reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    fingerprint: firefox
-  sni: tgju.org
-- name: VLESS-dl3.arta20.site
-  type: vless
-  server: dl3.arta20.site
-  port: 443
-  uuid: f30933ad-d91d-4342-966f-b674d26b26b2
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 7365f3fa-df0c-474b-417c-9616adaab9ed
   udp: true
   tls: false
-  network: grpc#GetXConfig-5
-- name: VLESS-38.114.120.40
+  network: ws#GetXConfig-1
+- name: VLESS-202.85.53.7
   type: vless
-  server: 38.114.120.40
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  udp: true
+  tls: false
+  network: ws#GetXConfig-3
+- name: TROJAN-kkz667euu3rs.ahmadzadegan1388.workers.dev
+  type: trojan
+  server: kkz667euu3rs.ahmadzadegan1388.workers.dev
+  port: 443
+  password: 50414e45-4c5f-5a45-5553-11ec741b276a
+  udp: true
+  tls: true
+  sni: kkz667euu3rs.ahmadzadegan1388.workers.dev#GetXConfig-6
+  skip-cert-verify: false
+- name: VLESS-fdn6.code-academy.ir
+  type: vless
+  server: fdn6.code-academy.ir
+  port: 8080
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
   udp: true
   tls: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    fingerprint: random
-  sni: cloudflare.com
-- name: TROJAN-begof-qua3.shsshbssvsb.workers.dev
-  type: trojan
-  server: begof-qua3.shsshbssvsb.workers.dev
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    fingerprint: firefox
+  sni: tgju.org
+- name: VLESS-up.code-academy.ir
+  type: vless
+  server: up.code-academy.ir
   port: 443
-  password: 22705007-a023-4356-a056-19b2817e44f8
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
   udp: true
   tls: true
-  sni: begof-qua3.shsshbssvsb.workers.dev#GetXConfig-9
-  skip-cert-verify: false
-- name: VLESS-game.celvixo.ir
+  network: ws
+  ws-path: /?ed=2048
+  ws-headers:
+    Host: up.code-academy.ir
+  sni: up.code-academy.ir#GetXConfig-9
+- name: 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-11
+  type: vmess
+  server: 178.83.209.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
+  type: vmess
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  type: vmess
+  server: ghus02.westmgreen.com
+  port: 443
+  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /wes
+  ws-headers:
+    Host: ghus02.westmgreen.com
+- name: VLESS-57.129.131.200
   type: vless
-  server: game.celvixo.ir
-  port: 2087
-  uuid: 25dc3dac-cf63-4ac3-c40c-a5048e635f39
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   udp: true
   tls: false
-  network: ws#GetXConfig-10
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-11
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
   network: tcp
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-12
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-151.101.65.242
+- name: VLESS-152.69.226.63
   type: vless
-  server: 151.101.65.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /ws#Farah_VPN-13
-  ws-headers:
-    Host: barbered-mattocks.video-streams.org
-  sni: barbered-mattocks.video-streams.org
-- name: VLESS-213.35.126.38
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
   tls: false
   network: ws
-  ws-path: /#Farah_VPN-14
-  ws-headers:
-    Host: 213.35.126.38
-- name: SS-141.98.101.181-aes-128-
-  type: ss
-  server: 141.98.101.181
-  port: 44315
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: '@meliproxyy-21'
-  type: vmess
-  server: 149.7.16.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-- name: VLESS-63.33.112.153
+  ws-path: /#Farah_VPN-15
+- name: VLESS-51.24.71.12
   type: vless
-  server: 63.33.112.153
+  server: 51.24.71.12
   port: 443
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
   udp: true
   tls: true
   network: ws
-  ws-path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-  sni: aws95-03d6.ir-learn.com#meliproxyy-22
+  ws-path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
+  sni: aws49-1d3e.ir-learn.com#meliproxyy-21
+- name: VLESS-tr.subscriptionservice.ir
+  type: vless
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: 3e45751e-f658-4de4-a2da-66a2f0f18cee
+  udp: true
+  tls: false
+  network: tcp#meliproxyy-22
+- name: VLESS-31.76.27.151
+  type: vless
+  server: 31.76.27.151
+  port: 12591
+  uuid: 31e19abc-cfda-4368-a80a-ea3429559668
+  udp: true
+  tls: false
+  network: tcp
+  flow: xtls-rprx-vision#meliproxyy-23
+- name: VLESS-31.70.206.203
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    fingerprint: edge
+  sni: storage.yandexcloud.net
+- name: VLESS-144.31.2.26
+  type: vless
+  server: 144.31.2.26
+  port: 443
+  uuid: 0ddc8954-b7ea-4f61-8a4e-56d6341fcd41
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
+    fingerprint: qq
+  sni: gmb2.khinikadze.com#meliproxyy-25
+- name: VLESS-179.254.166.8
+  type: vless
+  server: 179.254.166.8
+  port: 443
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  udp: true
+  tls: true
+  network: grpc
+  grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  sni: rankbackoff.cleanfoodshop.org#meliproxyy-26
+- name: VLESS-16.52.223.57
+  type: vless
+  server: 16.52.223.57
+  port: 443
+  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
+  sni: aws12-4383.ir-learn.com#meliproxyy-27
+- name: VLESS-kala.fortresshost.ir
+  type: vless
+  server: kala.fortresshost.ir
+  port: 443
+  uuid: e09c2ee4-ccec-47b9-fe5c-9d3a3de10a8a
+  udp: true
+  tls: true
+  network: xhttp
+  sni: kala.fortresshost.ir#meliproxyy-28
+- name: VLESS-aws14-9484.ir-learn.com
+  type: vless
+  server: aws14-9484.ir-learn.com
+  port: 443
+  uuid: 50a6b5fc-c9f5-47f3-a419-d5f130afc5d9
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
+  sni: aws14-9484.ir-learn.com#meliproxyy-29
 - name: VLESS-aws23-5f99.ir-learn.com
   type: vless
   server: aws23-5f99.ir-learn.com
@@ -135,111 +206,54 @@ proxies:
   tls: true
   network: ws
   ws-path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-  sni: aws23-5f99.ir-learn.com#meliproxyy-23
-- name: VLESS-52.210.159.34
-  type: vless
-  server: 52.210.159.34
-  port: 443
-  uuid: 9dd9257b-60a9-4f6d-82e8-a24674aa1f86
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg
-  sni: aws77-6ead.ir-learn.com#meliproxyy-24
-- name: VLESS-94.241.172.107
-  type: vless
-  server: 94.241.172.107
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  udp: true
-  tls: true
-  network: xhttp
-  sni: 94.241.172.107#meliproxyy-25
-- name: VLESS-aws51-d795.ir-learn.com
-  type: vless
-  server: aws51-d795.ir-learn.com
-  port: 443
-  uuid: e4a56071-6cb0-4d14-9d51-81bfcc2e9f8d
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /Cpanel/Api/Logs/key=kqlld4ubec991hfqpsyt0ydqjjwcp76eg3wlz1h37ly54mr8glywp9ps5xb4cuta
-  sni: aws51-d795.ir-learn.com#meliproxyy-26
-- name: VLESS-3.69.57.134
-  type: vless
-  server: 3.69.57.134
-  port: 443
-  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
-  sni: aws100-e525.ir-learn.com#meliproxyy-27
-- name: VLESS-tr.subscriptionservice.ir
-  type: vless
-  server: tr.subscriptionservice.ir
-  port: 8443
-  uuid: 3e45751e-f658-4de4-a2da-66a2f0f18cee
-  udp: true
-  tls: false
-  network: tcp#meliproxyy-28
-- name: VLESS-dl.bluemusic.us.ci
-  type: vless
-  server: dl.bluemusic.us.ci
-  port: 443
-  uuid: 7f63f25e-ebda-4768-815d-53316d8fba5e
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /interviews/472306-iran-phone-registry-fee-adjustment/
-  ws-headers:
-    Host: dl.bluenetdm.dpdns.org
-  sni: dl.bluenetdm.dpdns.org#meliproxyy-29
+  sni: aws23-5f99.ir-learn.com#meliproxyy-30
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VLESS-fdn8.gmax12.ir
-  - VLESS-dl3.arta20.site
-  - VLESS-38.114.120.40
-  - TROJAN-begof-qua3.shsshbssvsb.workers.dev
   - VLESS-game.celvixo.ir
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-11
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-12
-  - VLESS-151.101.65.242
-  - VLESS-213.35.126.38
-  - SS-141.98.101.181-aes-128-
-  - '@meliproxyy-21'
-  - VLESS-63.33.112.153
-  - VLESS-aws23-5f99.ir-learn.com
-  - VLESS-52.210.159.34
-  - VLESS-94.241.172.107
-  - VLESS-aws51-d795.ir-learn.com
-  - VLESS-3.69.57.134
+  - VLESS-202.85.53.7
+  - TROJAN-kkz667euu3rs.ahmadzadegan1388.workers.dev
+  - VLESS-fdn6.code-academy.ir
+  - VLESS-up.code-academy.ir
+  - 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-11
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  - VLESS-57.129.131.200
+  - VLESS-152.69.226.63
+  - VLESS-51.24.71.12
   - VLESS-tr.subscriptionservice.ir
-  - VLESS-dl.bluemusic.us.ci
+  - VLESS-31.76.27.151
+  - VLESS-31.70.206.203
+  - VLESS-144.31.2.26
+  - VLESS-179.254.166.8
+  - VLESS-16.52.223.57
+  - VLESS-kala.fortresshost.ir
+  - VLESS-aws14-9484.ir-learn.com
+  - VLESS-aws23-5f99.ir-learn.com
 - name: Auto
   type: url-test
   proxies:
-  - VLESS-fdn8.gmax12.ir
-  - VLESS-dl3.arta20.site
-  - VLESS-38.114.120.40
-  - TROJAN-begof-qua3.shsshbssvsb.workers.dev
   - VLESS-game.celvixo.ir
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-11
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-12
-  - VLESS-151.101.65.242
-  - VLESS-213.35.126.38
-  - SS-141.98.101.181-aes-128-
-  - '@meliproxyy-21'
-  - VLESS-63.33.112.153
-  - VLESS-aws23-5f99.ir-learn.com
-  - VLESS-52.210.159.34
-  - VLESS-94.241.172.107
-  - VLESS-aws51-d795.ir-learn.com
-  - VLESS-3.69.57.134
+  - VLESS-202.85.53.7
+  - TROJAN-kkz667euu3rs.ahmadzadegan1388.workers.dev
+  - VLESS-fdn6.code-academy.ir
+  - VLESS-up.code-academy.ir
+  - 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-11
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-12
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-13
+  - VLESS-57.129.131.200
+  - VLESS-152.69.226.63
+  - VLESS-51.24.71.12
   - VLESS-tr.subscriptionservice.ir
-  - VLESS-dl.bluemusic.us.ci
+  - VLESS-31.76.27.151
+  - VLESS-31.70.206.203
+  - VLESS-144.31.2.26
+  - VLESS-179.254.166.8
+  - VLESS-16.52.223.57
+  - VLESS-kala.fortresshost.ir
+  - VLESS-aws14-9484.ir-learn.com
+  - VLESS-aws23-5f99.ir-learn.com
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

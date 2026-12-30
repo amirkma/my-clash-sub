@@ -5,33 +5,33 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SS-Main.sorixety.zqpm.ir-chacha20
+- name: SS-193.29.139.235-chacha20
   type: ss
-  server: Main.sorixety.zqpm.ir
-  port: 50004
+  server: 193.29.139.235
+  port: 44399
   cipher: chacha20-ietf-poly1305
-  password: AMbKFE9ikWZJrP8N0GEgHlMDP3AW-5Zz
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: SS-185.184.128.1-chacha20
+  type: ss
+  server: 185.184.128.1
+  port: 22105
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
   udp: true
 - name: SS-54.36.209.221-chacha20
   type: ss
   server: 54.36.209.221
-  port: 2240
+  port: 22152
   cipher: chacha20-ietf-poly1305
   password: rvwD6ST56X0IqCVxinkkz7
-  udp: true
-- name: SS-82.38.31.162-chacha20
-  type: ss
-  server: 82.38.31.162
-  port: 44371
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - SS-Main.sorixety.zqpm.ir-chacha20
+  - SS-193.29.139.235-chacha20
+  - SS-185.184.128.1-chacha20
   - SS-54.36.209.221-chacha20
-  - SS-82.38.31.162-chacha20
 rules:
 - MATCH,PROXY

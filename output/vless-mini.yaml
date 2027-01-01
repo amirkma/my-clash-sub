@@ -5,153 +5,6 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: VLESS-31.15.17.114
-  type: vless
-  server: 31.15.17.114
-  port: 443
-  uuid: bwcsain
-  udp: true
-  tls: true
-  network: tcp#GetXConfig-1
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: bYJq2KlovKTIYRlUng6qaWp5zGJEKsc1fQOuxja6SnI
-    short-id: e8a3
-    fingerprint: chrome
-  sni: c.s-microsoft.com
-- name: VLESS-cdn.yemnaro.ir
-  type: vless
-  server: cdn.yemnaro.ir
-  port: 443
-  uuid: c4a1c956-d7da-40bf-b6cb-68bd5e629e97
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: EMMr7Eqwy3wpgbatnOaAmym5Tm4nXyJlC83iVvCadmk
-    fingerprint: firefox
-  sni: opensuse.org
-- name: VLESS-star0.kharabetam.de
-  type: vless
-  server: star0.kharabetam.de
-  port: 2053
-  uuid: 3afeca27-8f56-4573-aa5d-1b6739586e54
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /NoBodyKnowS
-  ws-headers:
-    Host: cld.kharabetam.de
-  sni: cld.kharabetam.de#GetXConfig-3
-- name: VLESS-openai.com
-  type: vless
-  server: openai.com
-  port: 2083
-  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /ghortangooleh
-  ws-headers:
-    Host: mizan.testupload.ir
-  sni: mizan.testupload.ir#GetXConfig-4
-- name: VLESS-83.228.244.116
-  type: vless
-  server: 83.228.244.116
-  port: 443
-  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
-    fingerprint: chrome
-  sni: www.cloudflare.com
-- name: VLESS-gcgliii.figlimigli.ink
-  type: vless
-  server: gcgliii.figlimigli.ink
-  port: 8443
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  udp: true
-  tls: true
-  network: xhttp
-  sni: gcgliii.figlimigli.ink#GetXConfig-6
-- name: VLESS-62.60.193.111
-  type: vless
-  server: 62.60.193.111
-  port: 27132
-  uuid: 4718900d-3557-4ab6-95c7-fa0f81399faa
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: sw_54X7UK_nI0Orb3zjAAGreR_URC21YMqqQo90GvnE
-    short-id: d4b9ecf7
-    fingerprint: chrome
-  sni: play.google.com
-- name: VLESS-usa.gameonlinedota.ir
-  type: vless
-  server: usa.gameonlinedota.ir
-  port: 2083
-  uuid: 39984718-7b43-45bf-a976-cac6a9a1b05a
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: WwcL7jIjoJpS2KwWZT8ZOnlpBI1_86shdDv_g1h5WXw
-    fingerprint: chrome
-  sni: play.google.com
-- name: VLESS-ir10.mobileemdad.top
-  type: vless
-  server: ir10.mobileemdad.top
-  port: 443
-  uuid: f5c167ae-8c6a-440c-85ac-f1d91617f419
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: 377decf9
-    fingerprint: firefox
-  sni: tgju.org
-- name: VLESS-172.67.247.113
-  type: vless
-  server: 172.67.247.113
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-  ws-headers:
-    Host: site.check-looks.space
-  sni: site.check-looks.space#GetXConfig-10
-- name: VLESS-amf-3.amshap.info
-  type: vless
-  server: amf-3.amshap.info
-  port: 8057
-  uuid: a9d5af77-bf34-474f-be94-cf0b8d381796
-  udp: true
-  tls: true
-  network: tcp
-  sni: amf-1.amshap.info#GetXConfig-11
-- name: VLESS-104.26.12.37
-  type: vless
-  server: 104.26.12.37
-  port: 2053
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /settings/blog#GetXConfig-12
-  ws-headers:
-    Host: d39333476.pages.dev
-  sni: d39333476.pages.dev
 - name: VLESS-www.wto.org
   type: vless
   server: www.wto.org
@@ -160,7 +13,7 @@ proxies:
   udp: true
   tls: true
   network: ws
-  ws-path: /?ed=2560#GetXConfig-13
+  ws-path: /?ed=2560#GetXConfig-1
   ws-headers:
     Host: c7dabe95.proxy-978.pages.dev
   sni: c7dabe95.proxy-978.pages.dev
@@ -172,130 +25,262 @@ proxies:
   udp: true
   tls: true
   network: ws
-  ws-path: /@Marisa_kristi#GetXConfig-14
+  ws-path: /@Marisa_kristi#GetXConfig-2
   ws-headers:
     Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
   sni: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-- name: VLESS-104.26.13.31
+- name: VLESS-45.154.244.172
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  tls: false
-  network: ws
-  ws-path: /#Farah_VPN-15
-  ws-headers:
-    Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-  sni: ip.sb
-- name: VLESS-104.21.46.87
-  type: vless
-  server: 104.21.46.87
+  server: 45.154.244.172
   port: 443
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  uuid: ce7a7c49-4574-4c0f-9976-b24242e5c1cb
   udp: true
   tls: true
-  network: ws
-  ws-path: /Lunex#Farah_VPN-16
-  ws-headers:
-    Host: lunex.zonexbest.xyz
-  sni: lunex.zonexbest.xyz
-- name: VLESS-38.145.220.193
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  udp: true
-  tls: true
-  network: tcp
+  network: tcp#GetXConfig-3
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    public-key: wy9PvxM7TfcGf2yUDAviSqLZH9gt8yf1qRXzKc_jmzo
+    short-id: abfd1700
     fingerprint: firefox
-  sni: www.cloudflare.com
-- name: VLESS-82.118.16.187
+  sni: kds7632.qatttro.icu
+- name: VLESS-151.101.193.242
   type: vless
-  server: 82.118.16.187
+  server: 151.101.193.242
   port: 443
-  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
+  uuid: da546ae1-49ee-4d95-9727-49708192125b
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws#GetXConfig-4
+  ws-headers:
+    Host: grimness-backlogs.cdn-content.com
+  sni: grimness-backlogs.cdn-content.com
+- name: VLESS-129.101.109.230
+  type: vless
+  server: 129.101.109.230
+  port: 9897
+  uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-5
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PnTYqmpiUAnCuM96AtjxJEV2Hd1vPpy7ty9VMQFvnX4
+    fingerprint: qq
+  sni: bulba.xatabvpn.cc
+- name: VLESS-151.101.65.242
+  type: vless
+  server: 151.101.65.242
+  port: 443
+  uuid: 9d50fde6-7e89-4dee-9fee-17a77046604c
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: ghosts-spasm.quick-cdn.net
+  sni: ghosts-spasm.quick-cdn.net
+- name: VLESS-ghosts-spasm.quick-cdn.net
+  type: vless
+  server: ghosts-spasm.quick-cdn.net
+  port: 443
+  uuid: 098168e3-26f4-4b24-b0ea-6939097e5119
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: ghosts-spasm.quick-cdn.net
+  sni: ghosts-spasm.quick-cdn.net
+- name: VLESS-bounded-crammed.video-streams.org
+  type: vless
+  server: bounded-crammed.video-streams.org
+  port: 443
+  uuid: 476bdb75-0d9b-49f2-a492-4cd68f594d32
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: bounded-crammed.video-streams.org
+  sni: bounded-crammed.video-streams.org
+- name: VLESS-45.13.226.192
+  type: vless
+  server: 45.13.226.192
+  port: 443
+  uuid: 8850dcb3-3978-488e-899c-18def71e1ad9
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-9
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    fingerprint: chrome
+  sni: de.galactichub.online
+- name: VLESS-81.12.34.37
+  type: vless
+  server: 81.12.34.37
+  port: 4064
+  uuid: c19792e9-66de-4b5b-90ba-4fc939e70e5d
   udp: true
   tls: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU#Farah_VPN-18
+    public-key: cpl6BMRNLpFY6SsdOMPGasfzSYQpxx2gS-4R5zqmIjM
     fingerprint: chrome
-  sni: www.cloudflare.com
-- name: VLESS-138.124.86.230
+  sni: www.nvidia.com
+- name: VLESS-lu1.hyperlinklt.com
   type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  server: lu1.hyperlinklt.com
+  port: 11219
+  uuid: dc77e835-8cb8-b430-69f9-d4e43b787988
+  udp: true
+  tls: true
+  network: tcp
+  sni: lu1.hyperlinklt.com#GetXConfig-11
+  flow: xtls-rprx-vision
+- name: VLESS-172.67.187.188
+  type: vless
+  server: 172.67.187.188
+  port: 2083
+  uuid: 73e61d86-b9ae-4691-8769-3e7676bc42ba
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /speedtest
+  ws-headers:
+    Host: de.mhrnet.com
+  sni: de.mhrnet.com#GetXConfig-12
+- name: VLESS-f-input-1.kryvento.ir
+  type: vless
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
   tls: false
-  network: grpc
-  grpc-service-name: 138-124-86-230-sslip-io
-  sni: 138-124-86-230.sslip.io
-- name: VLESS-47.79.149.248
+  network: tcp
+  sni: f-output-1.kryvento.ir
+- name: VLESS-s.vnexjet.ir
   type: vless
-  server: 47.79.149.248
-  port: 38388
-  uuid: 45c8d20e-0222-4b16-8d21-37318456b980
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: false
+  network: tcp
+  sni: s.vnexjet.ir
+- name: VLESS-g-input-1.kryvento.ir
+  type: vless
+  server: g-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  udp: true
+  tls: false
+  network: tcp
+  sni: g-output-1.kryvento.ir
+- name: VLESS-openai.com
+  type: vless
+  server: openai.com
+  port: 2083
+  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
   udp: true
   tls: true
-  network: tcp
+  network: ws
+  ws-path: /ghortangooleh#Farah_VPN-16
+  ws-headers:
+    Host: mizan.testupload.ir
+  sni: mizan.testupload.ir
+- name: VLESS-84.235.244.108
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-17
+  ws-headers:
+    Host: uae.unixzone.us
+  sni: uae.unixzone.us
+- name: VLESS-79.182.39.16
+  type: vless
+  server: 79.182.39.16
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  network: grpc
+  grpc-service-name: 5b79e8a94241
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: xHaPe5SLprSSqGccSor5d3tCRuwyowBwFeYrVXoSz3w
-    fingerprint: chrome
-  sni: itunes.apple.com
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#Farah_VPN-18
+    fingerprint: firefox
+  sni: 15b171g.nl7.h1clayd.click
+- name: VLESS-57.129.131.200
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-152.69.226.63
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  network: ws
+  ws-path: /#Farah_VPN-20
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VLESS-31.15.17.114
-  - VLESS-cdn.yemnaro.ir
-  - VLESS-star0.kharabetam.de
-  - VLESS-openai.com
-  - VLESS-83.228.244.116
-  - VLESS-gcgliii.figlimigli.ink
-  - VLESS-62.60.193.111
-  - VLESS-usa.gameonlinedota.ir
-  - VLESS-ir10.mobileemdad.top
-  - VLESS-172.67.247.113
-  - VLESS-amf-3.amshap.info
-  - VLESS-104.26.12.37
   - VLESS-www.wto.org
   - VLESS-129.153.71.28
-  - VLESS-104.26.13.31
-  - VLESS-104.21.46.87
-  - VLESS-38.145.220.193
-  - VLESS-82.118.16.187
-  - VLESS-138.124.86.230
-  - VLESS-47.79.149.248
+  - VLESS-45.154.244.172
+  - VLESS-151.101.193.242
+  - VLESS-129.101.109.230
+  - VLESS-151.101.65.242
+  - VLESS-ghosts-spasm.quick-cdn.net
+  - VLESS-bounded-crammed.video-streams.org
+  - VLESS-45.13.226.192
+  - VLESS-81.12.34.37
+  - VLESS-lu1.hyperlinklt.com
+  - VLESS-172.67.187.188
+  - VLESS-f-input-1.kryvento.ir
+  - VLESS-s.vnexjet.ir
+  - VLESS-g-input-1.kryvento.ir
+  - VLESS-openai.com
+  - VLESS-84.235.244.108
+  - VLESS-79.182.39.16
+  - VLESS-57.129.131.200
+  - VLESS-152.69.226.63
 - name: Auto
   type: url-test
   proxies:
-  - VLESS-31.15.17.114
-  - VLESS-cdn.yemnaro.ir
-  - VLESS-star0.kharabetam.de
-  - VLESS-openai.com
-  - VLESS-83.228.244.116
-  - VLESS-gcgliii.figlimigli.ink
-  - VLESS-62.60.193.111
-  - VLESS-usa.gameonlinedota.ir
-  - VLESS-ir10.mobileemdad.top
-  - VLESS-172.67.247.113
-  - VLESS-amf-3.amshap.info
-  - VLESS-104.26.12.37
   - VLESS-www.wto.org
   - VLESS-129.153.71.28
-  - VLESS-104.26.13.31
-  - VLESS-104.21.46.87
-  - VLESS-38.145.220.193
-  - VLESS-82.118.16.187
-  - VLESS-138.124.86.230
-  - VLESS-47.79.149.248
+  - VLESS-45.154.244.172
+  - VLESS-151.101.193.242
+  - VLESS-129.101.109.230
+  - VLESS-151.101.65.242
+  - VLESS-ghosts-spasm.quick-cdn.net
+  - VLESS-bounded-crammed.video-streams.org
+  - VLESS-45.13.226.192
+  - VLESS-81.12.34.37
+  - VLESS-lu1.hyperlinklt.com
+  - VLESS-172.67.187.188
+  - VLESS-f-input-1.kryvento.ir
+  - VLESS-s.vnexjet.ir
+  - VLESS-g-input-1.kryvento.ir
+  - VLESS-openai.com
+  - VLESS-84.235.244.108
+  - VLESS-79.182.39.16
+  - VLESS-57.129.131.200
+  - VLESS-152.69.226.63
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

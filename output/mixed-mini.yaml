@@ -5,184 +5,6 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: VLESS-31.15.17.114
-  type: vless
-  server: 31.15.17.114
-  port: 443
-  uuid: bwcsain
-  udp: true
-  tls: true
-  network: tcp#GetXConfig-1
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: bYJq2KlovKTIYRlUng6qaWp5zGJEKsc1fQOuxja6SnI
-    short-id: e8a3
-    fingerprint: chrome
-  sni: c.s-microsoft.com
-- name: VLESS-cdn.yemnaro.ir
-  type: vless
-  server: cdn.yemnaro.ir
-  port: 443
-  uuid: c4a1c956-d7da-40bf-b6cb-68bd5e629e97
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: EMMr7Eqwy3wpgbatnOaAmym5Tm4nXyJlC83iVvCadmk
-    fingerprint: firefox
-  sni: opensuse.org
-- name: VLESS-star0.kharabetam.de
-  type: vless
-  server: star0.kharabetam.de
-  port: 2053
-  uuid: 3afeca27-8f56-4573-aa5d-1b6739586e54
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /NoBodyKnowS
-  ws-headers:
-    Host: cld.kharabetam.de
-  sni: cld.kharabetam.de#GetXConfig-5
-- name: 'نامشخص 🏳️ | @GetXConfig | #19698-7'
-  type: vmess
-  server: iran2.sweetiepanel.ir
-  port: 5373
-  uuid: 1e824d78-ef83-40b9-9a74-7ce03861464f
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: VLESS-openai.com
-  type: vless
-  server: openai.com
-  port: 2083
-  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /ghortangooleh
-  ws-headers:
-    Host: mizan.testupload.ir
-  sni: mizan.testupload.ir#GetXConfig-9
-- name: VLESS-83.228.244.116
-  type: vless
-  server: 83.228.244.116
-  port: 443
-  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
-    fingerprint: chrome
-  sni: www.cloudflare.com
-- name: VLESS-gcgliii.figlimigli.ink
-  type: vless
-  server: gcgliii.figlimigli.ink
-  port: 8443
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  udp: true
-  tls: true
-  network: xhttp
-  sni: gcgliii.figlimigli.ink#GetXConfig-13
-- name: 'نامشخص 🏳️ | @GetXConfig | #19702-15'
-  type: vmess
-  server: tun.fxhunter.ir
-  port: 6856
-  uuid: ff02ec68-1936-4d62-8604-361d479bb93a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-path: '/Fredxhunter '
-  ws-headers:
-    Host: tun.fxhunter.ir
-- name: VLESS-62.60.193.111
-  type: vless
-  server: 62.60.193.111
-  port: 27132
-  uuid: 4718900d-3557-4ab6-95c7-fa0f81399faa
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: sw_54X7UK_nI0Orb3zjAAGreR_URC21YMqqQo90GvnE
-    fingerprint: chrome
-  sni: play.google.com
-- name: 'ایران 🇮🇷 | @GetXConfig | #19704-19'
-  type: vmess
-  server: 185.215.231.129
-  port: 443
-  uuid: b829d9b2-b08a-4fa3-9014-6007611a3367
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: VLESS-usa.gameonlinedota.ir
-  type: vless
-  server: usa.gameonlinedota.ir
-  port: 2083
-  uuid: 39984718-7b43-45bf-a976-cac6a9a1b05a
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: WwcL7jIjoJpS2KwWZT8ZOnlpBI1_86shdDv_g1h5WXw
-    fingerprint: chrome
-  sni: play.google.com
-- name: VLESS-ir10.mobileemdad.top
-  type: vless
-  server: ir10.mobileemdad.top
-  port: 443
-  uuid: f5c167ae-8c6a-440c-85ac-f1d91617f419
-  udp: true
-  tls: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    fingerprint: firefox
-  sni: tgju.org
-- name: VLESS-172.67.247.113
-  type: vless
-  server: 172.67.247.113
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-  ws-headers:
-    Host: site.check-looks.space
-  sni: site.check-looks.space#GetXConfig-26
-- name: VLESS-amf-3.amshap.info
-  type: vless
-  server: amf-3.amshap.info
-  port: 8057
-  uuid: a9d5af77-bf34-474f-be94-cf0b8d381796
-  udp: true
-  tls: true
-  network: tcp
-  sni: amf-1.amshap.info#GetXConfig-30
-- name: VLESS-104.26.12.37
-  type: vless
-  server: 104.26.12.37
-  port: 2053
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  udp: true
-  tls: true
-  network: ws
-  ws-path: /settings/blog#GetXConfig-32
-  ws-headers:
-    Host: d39333476.pages.dev
-  sni: d39333476.pages.dev
 - name: VLESS-www.wto.org
   type: vless
   server: www.wto.org
@@ -191,7 +13,7 @@ proxies:
   udp: true
   tls: true
   network: ws
-  ws-path: /?ed=2560#GetXConfig-34
+  ws-path: /?ed=2560#GetXConfig-1
   ws-headers:
     Host: c7dabe95.proxy-978.pages.dev
   sni: c7dabe95.proxy-978.pages.dev
@@ -203,87 +25,259 @@ proxies:
   udp: true
   tls: true
   network: ws
-  ws-path: /@Marisa_kristi#GetXConfig-36
+  ws-path: /@Marisa_kristi#GetXConfig-3
   ws-headers:
     Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
   sni: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+- name: VLESS-45.154.244.172
+  type: vless
+  server: 45.154.244.172
+  port: 443
+  uuid: ce7a7c49-4574-4c0f-9976-b24242e5c1cb
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-5
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: wy9PvxM7TfcGf2yUDAviSqLZH9gt8yf1qRXzKc_jmzo
+    short-id: abfd1700
+    fingerprint: firefox
+  sni: kds7632.qatttro.icu
+- name: SS-jp.sth-outline.giize.com-chacha20
+  type: ss
+  server: jp.sth-outline.giize.com
+  port: 10817
+  cipher: chacha20-ietf-poly1305
+  password: zfIzZ8ra2qDXGu9LthR1uA
+  udp: true
+- name: VLESS-151.101.193.242
+  type: vless
+  server: 151.101.193.242
+  port: 443
+  uuid: da546ae1-49ee-4d95-9727-49708192125b
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws#GetXConfig-8
+  ws-headers:
+    Host: grimness-backlogs.cdn-content.com
+  sni: grimness-backlogs.cdn-content.com
+- name: VLESS-129.101.109.230
+  type: vless
+  server: 129.101.109.230
+  port: 9897
+  uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-10
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PnTYqmpiUAnCuM96AtjxJEV2Hd1vPpy7ty9VMQFvnX4
+    fingerprint: qq
+  sni: bulba.xatabvpn.cc
+- name: VLESS-151.101.65.242
+  type: vless
+  server: 151.101.65.242
+  port: 443
+  uuid: 9d50fde6-7e89-4dee-9fee-17a77046604c
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: ghosts-spasm.quick-cdn.net
+  sni: ghosts-spasm.quick-cdn.net
+- name: VLESS-ghosts-spasm.quick-cdn.net
+  type: vless
+  server: ghosts-spasm.quick-cdn.net
+  port: 443
+  uuid: 098168e3-26f4-4b24-b0ea-6939097e5119
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: ghosts-spasm.quick-cdn.net
+  sni: ghosts-spasm.quick-cdn.net
+- name: 'نامشخص 🏳️ | @GetXConfig | #19722-17'
+  type: vmess
+  server: sg2.spread-dev.com
+  port: 8443
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /a596c1dbbd730/
+  ws-headers:
+    Host: sg2.spread-dev.com
+- name: 'نامشخص 🏳️ | @GetXConfig | #19724-20'
+  type: vmess
+  server: vip6.ez0535.com
+  port: 443
+  uuid: e32cbc9c-05bd-4663-93a6-8d649f3e8be2
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-bounded-crammed.video-streams.org
+  type: vless
+  server: bounded-crammed.video-streams.org
+  port: 443
+  uuid: 476bdb75-0d9b-49f2-a492-4cd68f594d32
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /ws
+  ws-headers:
+    Host: bounded-crammed.video-streams.org
+  sni: bounded-crammed.video-streams.org
+- name: VLESS-45.13.226.192
+  type: vless
+  server: 45.13.226.192
+  port: 443
+  uuid: 8850dcb3-3978-488e-899c-18def71e1ad9
+  udp: true
+  tls: true
+  network: tcp#GetXConfig-24
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    fingerprint: chrome
+  sni: de.galactichub.online
+- name: 'نامشخص 🏳️ | @GetXConfig | #19727-26'
+  type: vmess
+  server: dashboard.nixonthost.top
+  port: 41042
+  uuid: f6aa1519-b157-4584-9dba-fca21d77213a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-81.12.34.37
+  type: vless
+  server: 81.12.34.37
+  port: 4064
+  uuid: c19792e9-66de-4b5b-90ba-4fc939e70e5d
+  udp: true
+  tls: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cpl6BMRNLpFY6SsdOMPGasfzSYQpxx2gS-4R5zqmIjM
+    fingerprint: chrome
+  sni: www.nvidia.com
+- name: VLESS-lu1.hyperlinklt.com
+  type: vless
+  server: lu1.hyperlinklt.com
+  port: 11219
+  uuid: dc77e835-8cb8-b430-69f9-d4e43b787988
+  udp: true
+  tls: true
+  network: tcp
+  sni: lu1.hyperlinklt.com#GetXConfig-30
+  flow: xtls-rprx-vision
+- name: VLESS-172.67.187.188
+  type: vless
+  server: 172.67.187.188
+  port: 2083
+  uuid: 73e61d86-b9ae-4691-8769-3e7676bc42ba
+  udp: true
+  tls: true
+  network: ws
+  ws-path: /speedtest
+  ws-headers:
+    Host: de.mhrnet.com
+  sni: de.mhrnet.com#GetXConfig-32
+- name: 'نامشخص 🏳️ | @GetXConfig | #19731-34'
+  type: vmess
+  server: tt.soralis.ir
+  port: 2087
+  uuid: fe126718-7a00-4297-bbc2-019f0448e5b3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: 'نامشخص 🏳️ | @GetXConfig | #19732-36'
+  type: vmess
+  server: tt.soralis.ir
+  port: 2052
+  uuid: fe126718-7a00-4297-bbc2-019f0448e5b3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
 - name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
   type: vmess
-  server: 76.9.109.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: haa.dashuai.cyou
+  port: 45054
+  uuid: 45048c5c-9aaa-4e43-a990-bb887672609a
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   network: tcp
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-39
-  type: vmess
-  server: 151.242.31.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: VLESS-f-input-1.kryvento.ir
+  type: vless
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
-  tls: true
+  tls: false
   network: tcp
-- name: 🇪🇪 Join+Telegram:@Farah_VPN 🇪🇪-40
-  type: vmess
-  server: 158.173.197.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
+  sni: f-output-1.kryvento.ir
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VLESS-31.15.17.114
-  - VLESS-cdn.yemnaro.ir
-  - VLESS-star0.kharabetam.de
-  - 'نامشخص 🏳️ | @GetXConfig | #19698-7'
-  - VLESS-openai.com
-  - VLESS-83.228.244.116
-  - VLESS-gcgliii.figlimigli.ink
-  - 'نامشخص 🏳️ | @GetXConfig | #19702-15'
-  - VLESS-62.60.193.111
-  - 'ایران 🇮🇷 | @GetXConfig | #19704-19'
-  - VLESS-usa.gameonlinedota.ir
-  - VLESS-ir10.mobileemdad.top
-  - VLESS-172.67.247.113
-  - VLESS-amf-3.amshap.info
-  - VLESS-104.26.12.37
   - VLESS-www.wto.org
   - VLESS-129.153.71.28
+  - VLESS-45.154.244.172
+  - SS-jp.sth-outline.giize.com-chacha20
+  - VLESS-151.101.193.242
+  - VLESS-129.101.109.230
+  - VLESS-151.101.65.242
+  - VLESS-ghosts-spasm.quick-cdn.net
+  - 'نامشخص 🏳️ | @GetXConfig | #19722-17'
+  - 'نامشخص 🏳️ | @GetXConfig | #19724-20'
+  - VLESS-bounded-crammed.video-streams.org
+  - VLESS-45.13.226.192
+  - 'نامشخص 🏳️ | @GetXConfig | #19727-26'
+  - VLESS-81.12.34.37
+  - VLESS-lu1.hyperlinklt.com
+  - VLESS-172.67.187.188
+  - 'نامشخص 🏳️ | @GetXConfig | #19731-34'
+  - 'نامشخص 🏳️ | @GetXConfig | #19732-36'
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-39
-  - 🇪🇪 Join+Telegram:@Farah_VPN 🇪🇪-40
+  - VLESS-f-input-1.kryvento.ir
 - name: Auto
   type: url-test
   proxies:
-  - VLESS-31.15.17.114
-  - VLESS-cdn.yemnaro.ir
-  - VLESS-star0.kharabetam.de
-  - 'نامشخص 🏳️ | @GetXConfig | #19698-7'
-  - VLESS-openai.com
-  - VLESS-83.228.244.116
-  - VLESS-gcgliii.figlimigli.ink
-  - 'نامشخص 🏳️ | @GetXConfig | #19702-15'
-  - VLESS-62.60.193.111
-  - 'ایران 🇮🇷 | @GetXConfig | #19704-19'
-  - VLESS-usa.gameonlinedota.ir
-  - VLESS-ir10.mobileemdad.top
-  - VLESS-172.67.247.113
-  - VLESS-amf-3.amshap.info
-  - VLESS-104.26.12.37
   - VLESS-www.wto.org
   - VLESS-129.153.71.28
+  - VLESS-45.154.244.172
+  - SS-jp.sth-outline.giize.com-chacha20
+  - VLESS-151.101.193.242
+  - VLESS-129.101.109.230
+  - VLESS-151.101.65.242
+  - VLESS-ghosts-spasm.quick-cdn.net
+  - 'نامشخص 🏳️ | @GetXConfig | #19722-17'
+  - 'نامشخص 🏳️ | @GetXConfig | #19724-20'
+  - VLESS-bounded-crammed.video-streams.org
+  - VLESS-45.13.226.192
+  - 'نامشخص 🏳️ | @GetXConfig | #19727-26'
+  - VLESS-81.12.34.37
+  - VLESS-lu1.hyperlinklt.com
+  - VLESS-172.67.187.188
+  - 'نامشخص 🏳️ | @GetXConfig | #19731-34'
+  - 'نامشخص 🏳️ | @GetXConfig | #19732-36'
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-38
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-39
-  - 🇪🇪 Join+Telegram:@Farah_VPN 🇪🇪-40
+  - VLESS-f-input-1.kryvento.ir
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

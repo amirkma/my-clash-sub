@@ -8,35 +8,14 @@ proxies:
 - name: SS-20.164.204.142-chacha20
   type: ss
   server: 20.164.204.142
-  port: 44314
+  port: 44312
   cipher: chacha20-ietf-poly1305
   password: ygPhgxnjZWZPB6ty
-  udp: true
-- name: SS-51.222.12.127-aes-256-
-  type: ss
-  server: 51.222.12.127
-  port: 44549
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: SS-102.37.156.224-chacha20
-  type: ss
-  server: 102.37.156.224
-  port: 44377
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: SS-66.163.117.245-chacha20
-  type: ss
-  server: 66.163.117.245
-  port: 44392
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
   udp: true
 - name: SS-54.36.209.221-chacha20
   type: ss
   server: 54.36.209.221
-  port: 22131
+  port: 22301
   cipher: chacha20-ietf-poly1305
   password: rvwD6ST56X0IqCVxinkkz7
   udp: true
@@ -45,19 +24,6 @@ proxy-groups:
   type: select
   proxies:
   - SS-20.164.204.142-chacha20
-  - SS-51.222.12.127-aes-256-
-  - SS-102.37.156.224-chacha20
-  - SS-66.163.117.245-chacha20
   - SS-54.36.209.221-chacha20
-- name: Auto
-  type: url-test
-  proxies:
-  - SS-20.164.204.142-chacha20
-  - SS-51.222.12.127-aes-256-
-  - SS-102.37.156.224-chacha20
-  - SS-66.163.117.245-chacha20
-  - SS-54.36.209.221-chacha20
-  url: http://www.gstatic.com/generate_204
-  interval: 300
 rules:
 - MATCH,PROXY

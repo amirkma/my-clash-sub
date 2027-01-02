@@ -225,38 +225,44 @@ proxies:
     public-key: 8V62XfzNYJwXlqohC2kJ7LKOj-anP94cIFSroSA_SiU
     fingerprint: chrome
   sni: aparat.com
-- name: VLESS-sw3.abyssguard.online
+- name: VLESS-s2.oghabonlinevips.com
   type: vless
-  server: sw3.abyssguard.online
-  port: 8443
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
-  udp: true
-  tls: false
-  network: tcp
-  sni: sw3.abyssguard.online
-  flow: xtls-rprx-vision
-- name: VLESS-8.220.219.254
-  type: vless
-  server: 8.220.219.254
+  server: s2.oghabonlinevips.com
   port: 443
-  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  uuid: 948ab575-fcde-489c-863e-700e39cc325c
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NyK6WNe0Y1u8V40uSEdsGW3PMrvWj2PD0NCrF9VuwxM
+    fingerprint: random
+  sni: arvancloud.ir
+- name: VLESS-104.26.13.31
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   udp: true
   tls: false
   network: ws
-  ws-path: /ws#Farah_VPN-19
-- name: VLESS-180.131.145.30
+  ws-path: /#Farah_VPN-19
+  ws-headers:
+    Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+  sni: ip.sb
+- name: VLESS-68.67.199.70
   type: vless
-  server: 180.131.145.30
-  port: 443
-  uuid: 53bda1a6-82d2-44e1-a1fe-47b9065e96bc
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  network: tcp
+  network: raw
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4
-    fingerprint: firefox
-  sni: www.cloudflare.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#Farah_VPN-20
+    fingerprint: chrome
+  sni: cloudflare.com
 proxy-groups:
 - name: PROXY
   type: select
@@ -278,9 +284,9 @@ proxy-groups:
   - VLESS-menu5.lezzattimel.ir
   - VLESS-menu3.lezzattimel.ir
   - VLESS-menu1.lezzattimel.ir
-  - VLESS-sw3.abyssguard.online
-  - VLESS-8.220.219.254
-  - VLESS-180.131.145.30
+  - VLESS-s2.oghabonlinevips.com
+  - VLESS-104.26.13.31
+  - VLESS-68.67.199.70
 - name: Auto
   type: url-test
   proxies:
@@ -301,9 +307,9 @@ proxy-groups:
   - VLESS-menu5.lezzattimel.ir
   - VLESS-menu3.lezzattimel.ir
   - VLESS-menu1.lezzattimel.ir
-  - VLESS-sw3.abyssguard.online
-  - VLESS-8.220.219.254
-  - VLESS-180.131.145.30
+  - VLESS-s2.oghabonlinevips.com
+  - VLESS-104.26.13.31
+  - VLESS-68.67.199.70
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:

@@ -5,26 +5,6 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 'نامشخص 🏳️ | @GetXConfig | #19865-1'
-  type: vmess
-  server: Shangool.hormozmobile10.ir
-  port: 1250
-  uuid: 7855b4c5-8da9-4de1-a5df-08f9d1fd256a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
-- name: 'نامشخص 🏳️ | @GetXConfig | #19866-3'
-  type: vmess
-  server: Shangool.hormozmobile10.ir
-  port: 11575
-  uuid: 7855b4c5-8da9-4de1-a5df-08f9d1fd256a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: tcp
 - name: VLESS-67.220.95.38
   type: vless
   server: 67.220.95.38
@@ -166,11 +146,11 @@ proxies:
   ws-path: /
   ws-headers:
     Host: force-xn.lorqina.ir
-  sni: force-xn.lorqina.ir#GetXConfig-25
+  sni: force-xn.lorqina.ir#GetXConfig-21
 - name: SS-20.164.204.142-chacha20
   type: ss
   server: 20.164.204.142
-  port: 44327
+  port: 44323
   cipher: chacha20-ietf-poly1305
   password: ygPhgxnjZWZPB6ty
   udp: true
@@ -252,12 +232,33 @@ proxies:
     public-key: 8V62XfzNYJwXlqohC2kJ7LKOj-anP94cIFSroSA_SiU
     fingerprint: chrome
   sni: aparat.com
+- name: 'نامشخص 🏳️ | @GetXConfig | #19885-36'
+  type: vmess
+  server: x4.topspeedarash.com
+  port: 42188
+  uuid: fe325115-20bf-4d27-959f-83f6204cf767
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: tcp
+- name: VLESS-s2.oghabonlinevips.com
+  type: vless
+  server: s2.oghabonlinevips.com
+  port: 443
+  uuid: 948ab575-fcde-489c-863e-700e39cc325c
+  udp: true
+  tls: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NyK6WNe0Y1u8V40uSEdsGW3PMrvWj2PD0NCrF9VuwxM
+    fingerprint: random
+  sni: arvancloud.ir
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 'نامشخص 🏳️ | @GetXConfig | #19865-1'
-  - 'نامشخص 🏳️ | @GetXConfig | #19866-3'
   - VLESS-67.220.95.38
   - VLESS-217.156.49.65
   - VLESS-185.212.50.175
@@ -276,11 +277,11 @@ proxy-groups:
   - VLESS-menu5.lezzattimel.ir
   - VLESS-menu3.lezzattimel.ir
   - VLESS-menu1.lezzattimel.ir
+  - 'نامشخص 🏳️ | @GetXConfig | #19885-36'
+  - VLESS-s2.oghabonlinevips.com
 - name: Auto
   type: url-test
   proxies:
-  - 'نامشخص 🏳️ | @GetXConfig | #19865-1'
-  - 'نامشخص 🏳️ | @GetXConfig | #19866-3'
   - VLESS-67.220.95.38
   - VLESS-217.156.49.65
   - VLESS-185.212.50.175
@@ -299,6 +300,8 @@ proxy-groups:
   - VLESS-menu5.lezzattimel.ir
   - VLESS-menu3.lezzattimel.ir
   - VLESS-menu1.lezzattimel.ir
+  - 'نامشخص 🏳️ | @GetXConfig | #19885-36'
+  - VLESS-s2.oghabonlinevips.com
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
